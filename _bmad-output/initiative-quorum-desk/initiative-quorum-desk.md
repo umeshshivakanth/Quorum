@@ -4,7 +4,7 @@ type: initiative
 title: "Quorum: options desk and equity ledger as a self-hosted web app"
 covers: []
 okrs: []
-sources: ["docs/prd.md", "docs/prd/epic-list.md", "docs/architecture.md"]
+sources: ["docs/prd/index.md", "docs/architecture/index.md"]
 companions: ["docs/architecture/index.md"]
 after: []
 risk: high

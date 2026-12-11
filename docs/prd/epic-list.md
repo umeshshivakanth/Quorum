@@ -22,7 +22,7 @@ Sequenced so each epic leaves a deployable increment. Each story's acceptance cr
 - 0.1 Kite SDK + OAuth + REST smoke on .NET 10 · 0.2 WebSocket cap and tick-rate measurement.
 
 **Epic 1 — Foundation, auth and broker connectivity.** Monorepo, CI with secret scanning, app login with 2FA, Kite OAuth connect and daily re-login UX (FR-AUTH-1..3,5), instrument sync, health page skeleton, IST clock abstraction (NFR-DET-1), settings store.
-- 1.1 Project scaffold + CI/CD + secret manager · 1.2 App user auth + 2FA · 1.3 Kite OAuth connect / token store / expiry handling · 1.4 Instrument dump sync + token resolver (FR-MD-2) · 1.5 Market calendar (hours, holidays, per-index expiries) (FR-MD-8) · 1.6 Health page v1.
+- 1.1 Monorepo scaffold, CI and local Docker stack · 1.2 Clock, calendar and IST time handling · 1.3 App user authentication with 2FA · 1.4 Daily Kite connect and token store · 1.5 Instrument catalogue sync · 1.6 Settings store and health page v1.
 
 **Epic 2 — Market data engine.** Streaming worker, subscriptions (index, future, options chain, VIX, sectors), candle builder 1m/5m/15m/1H/D, session state with day reset and warm-up registry, history seeding, tick persistence, reconnect.
 - 2.1 Tick ingest + reconnect · 2.2 Options chain window + rolling + extra tokens · 2.3 Candle builder + MTF aggregation · 2.4 Session lifecycle (reset, warm-up, seed-before-emit) · 2.5 Time-series persistence + replay source (same interface as live) · 2.6 ALL mode · **2.7 Recorded-day importer (moved from 13.2): validate and import a curated set of legacy fixture days into Parquet for replay and parity tests.**

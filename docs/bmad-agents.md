@@ -10,8 +10,6 @@ The work so far followed the **older BMAD v4 roles** (Analyst, PM, Architect, PO
 - Work is organised as a **Ticket Tree** (`_bmad-output/`): Program > Initiative > Epic > Story/Bug/Spike, each with its own markdown file and status.
 - Sofia **syncs the tree with Jira**: she publishes epics and stories, and pulls status, assignee and blocking links back. That matches the rule "docs first, then Jira".
 
-Nothing has been installed yet, so moving to the current structure costs only a re-layout of `docs/prd/epic-*.md` into the ticket tree.
-
 ## The agents
 
 | Agent | Skill id | What it does | Used on Quorum |
@@ -55,4 +53,4 @@ Epic > Story only. No Feature level. The initiative (`initiative-quorum-desk`) s
 - Ticket tree: `_bmad-output/initiative-quorum-desk/` (`tickets/tickets.toml` lists epics; each `epic-*/tickets/` holds its `tickets.toml` and `story-*.md` files).
 - Jira mirror config: `_bmad/custom/ticketing-store-config.toml` (project KAN).
 - Jira board index (every epic and story with its KAN key): `_bmad-output/initiative-quorum-desk/jira-board.md`. Each ticket file also carries `tracker_id`, `remote` and `tracker_status`.
-- To install the BMAD v7 skills locally: `npx bmad-method install` in the repo root, then talk to Sofia (`bmad-agent-po`), e.g. "What's ready?" or "Refine story 0.1".
+- BMAD v7 is installed in this repo (`_bmad/`, skills under `.claude/skills/`). Talk to Sofia (`bmad-agent-po`), e.g. "What's ready?" or "Refine story 0.1".
