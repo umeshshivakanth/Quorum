@@ -36,7 +36,7 @@ Mirror of the ticket tree in Jira project **Quorum (KAN)**. The ticket tree is t
 | 4.2 | [KAN-45](https://umeshshivakanthprojects.atlassian.net/browse/KAN-45) | Decision strip + header | mvp |
 | 4.3 | [KAN-46](https://umeshshivakanthprojects.atlassian.net/browse/KAN-46) | Factor / composite / recommendation widgets | mvp |
 | 4.4 | [KAN-47](https://umeshshivakanthprojects.atlassian.net/browse/KAN-47) | Options analytics widgets (OI, OI change, gamma heatmap) | mvp |
-| 4.5 | [KAN-48](https://umeshshivakanthprojects.atlassian.net/browse/KAN-48) | Global cues + info strip | mvp |
+| 4.5 | [KAN-48](https://umeshshivakanthprojects.atlassian.net/browse/KAN-48) | Information strip (global cues ticker moved to 10.1) | mvp |
 | 4.6 | [KAN-49](https://umeshshivakanthprojects.atlassian.net/browse/KAN-49) | Layout customisation | mvp |
 | 4.7 | [KAN-50](https://umeshshivakanthprojects.atlassian.net/browse/KAN-50) | Logs and history panels | mvp |
 | **E5** | [KAN-9](https://umeshshivakanthprojects.atlassian.net/browse/KAN-9) | Chart workspace | mvp |
@@ -44,17 +44,17 @@ Mirror of the ticket tree in Jira project **Quorum (KAN)**. The ticket tree is t
 | 5.2 | [KAN-52](https://umeshshivakanthprojects.atlassian.net/browse/KAN-52) | VWAP bands, pivots, levels, walls, max pain | mvp |
 | 5.3 | [KAN-53](https://umeshshivakanthprojects.atlassian.net/browse/KAN-53) | Volume profile panel + naked POCs + persistence | mvp |
 | 5.4 | [KAN-54](https://umeshshivakanthprojects.atlassian.net/browse/KAN-54) | Volume / CVD sub-chart | mvp |
-| 5.5 | [KAN-55](https://umeshshivakanthprojects.atlassian.net/browse/KAN-55) | MTF strip + structure overlays (swings, trendlines, liquidity pools) | mvp |
 | 5.6 | [KAN-56](https://umeshshivakanthprojects.atlassian.net/browse/KAN-56) | Price alerts + prefs | mvp |
-| 5.7 | [KAN-57](https://umeshshivakanthprojects.atlassian.net/browse/KAN-57) | Markers (trades, signals) | mvp |
 | **E6** | [KAN-10](https://umeshshivakanthprojects.atlassian.net/browse/KAN-10) | Price action and structure | mvp |
 | 6.1 | [KAN-58](https://umeshshivakanthprojects.atlassian.net/browse/KAN-58) | PA primitives library (levels, indicators, patterns) | mvp |
 | 6.2 | [KAN-59](https://umeshshivakanthprojects.atlassian.net/browse/KAN-59) | Brooks / Coulling / Natenberg / Connors voters | mvp |
 | 6.3 | [KAN-60](https://umeshshivakanthprojects.atlassian.net/browse/KAN-60) | Swing / structure / MTF cascade (enforced) | mvp |
 | 6.4 | [KAN-61](https://umeshshivakanthprojects.atlassian.net/browse/KAN-61) | HTF targets + liquidity stops | mvp |
 | 6.5 | [KAN-62](https://umeshshivakanthprojects.atlassian.net/browse/KAN-62) | PA display panels | mvp |
+| 6.6 | [KAN-55](https://umeshshivakanthprojects.atlassian.net/browse/KAN-55) | MTF strip + structure overlays (moved from 5.5) | mvp |
 | **E7** | [KAN-11](https://umeshshivakanthprojects.atlassian.net/browse/KAN-11) | Signal engine with central gate | mvp |
 | 7.1 | [KAN-63](https://umeshshivakanthprojects.atlassian.net/browse/KAN-63) | Signal model + store + ledger | mvp |
+| 7.9 | [KAN-119](https://umeshshivakanthprojects.atlassian.net/browse/KAN-119) | Reversal Watch: banner, 30-minute contrarian block, alert (built after 7.1, before 7.2) | mvp |
 | 7.2 | [KAN-64](https://umeshshivakanthprojects.atlassian.net/browse/KAN-64) | Central emission gate (MTF, reversal block, cooldown, time rules, warm-up, dedup) with suppression log | mvp |
 | 7.3 | [KAN-65](https://umeshshivakanthprojects.atlassian.net/browse/KAN-65) | Validation gate PASS/FAIL/ABSTAIN (shared lib) | mvp |
 | 7.4 | [KAN-66](https://umeshshivakanthprojects.atlassian.net/browse/KAN-66) | Rules signals + direction state machine | mvp |
@@ -70,12 +70,13 @@ Mirror of the ticket tree in Jira project **Quorum (KAN)**. The ticket tree is t
 | 8.5 | [KAN-75](https://umeshshivakanthprojects.atlassian.net/browse/KAN-75) | Auto exits (SL, target, trail, MIS 15:15, close-all) | mvp |
 | 8.6 | [KAN-76](https://umeshshivakanthprojects.atlassian.net/browse/KAN-76) | Multi-leg strategies with leg-failure handling | mvp |
 | 8.7 | [KAN-77](https://umeshshivakanthprojects.atlassian.net/browse/KAN-77) | Risk panel + kill-switch reset audit | mvp |
+| 8.9 | [KAN-57](https://umeshshivakanthprojects.atlassian.net/browse/KAN-57) | Markers (trades, signals) (moved from 5.7; built before 8.8) | mvp |
 | 8.8 | [KAN-78](https://umeshshivakanthprojects.atlassian.net/browse/KAN-78) | Live Kite orders from a static IP (phase 2 only) | mvp |
 | **E9** | [KAN-13](https://umeshshivakanthprojects.atlassian.net/browse/KAN-13) | Alerts and reports | mvp |
 | 9.2 | [KAN-80](https://umeshshivakanthprojects.atlassian.net/browse/KAN-80) | Alert rules (min confidence, cooldown, entry-only) | mvp |
 | 9.3 | [KAN-81](https://umeshshivakanthprojects.atlassian.net/browse/KAN-81) | Scheduled reports (5-min snapshot, EOD summary) | mvp |
 | **E10** | [KAN-14](https://umeshshivakanthprojects.atlassian.net/browse/KAN-14) | Pre-market and AI advisor | v1-1 |
-| 10.1 | [KAN-82](https://umeshshivakanthprojects.atlassian.net/browse/KAN-82) | Global cues + FII/DII sources (with fallbacks) | v1-1 |
+| 10.1 | [KAN-82](https://umeshshivakanthprojects.atlassian.net/browse/KAN-82) | Global cues + FII/DII sources (with fallbacks) + cockpit ticker | v1-1 |
 | 10.2 | [KAN-83](https://umeshshivakanthprojects.atlassian.net/browse/KAN-83) | Pre-market scorer + risk overrides + conflicts | v1-1 |
 | 10.3 | [KAN-84](https://umeshshivakanthprojects.atlassian.net/browse/KAN-84) | Morning brief (LLM) + playbook UI | v1-1 |
 | 10.4 | [KAN-85](https://umeshshivakanthprojects.atlassian.net/browse/KAN-85) | Shadow accuracy tracker | v1-1 |
@@ -92,7 +93,7 @@ Mirror of the ticket tree in Jira project **Quorum (KAN)**. The ticket tree is t
 | 12.4 | [KAN-94](https://umeshshivakanthprojects.atlassian.net/browse/KAN-94) | Results UI (cards, equity curve, trades) + export | v1-1 |
 | 12.5 | [KAN-95](https://umeshshivakanthprojects.atlassian.net/browse/KAN-95) | Variants (ticks, edge filter, VPA) | v1-1 |
 | **E13** | [KAN-17](https://umeshshivakanthprojects.atlassian.net/browse/KAN-17) | Data migration | v1-1 |
-| 13.1 | [KAN-96](https://umeshshivakanthprojects.atlassian.net/browse/KAN-96) | SQL Server → new DB import | v1-1 |
+| 13.1 | [KAN-96](https://umeshshivakanthprojects.atlassian.net/browse/KAN-96) | SQL Server → new DB import (Desk tables) | v1-1 |
 | 13.2 | [KAN-97](https://umeshshivakanthprojects.atlassian.net/browse/KAN-97) | Bulk HistoricalFixtures import (validated, deduped; extends the curated importer from 2.7) | v1-1 |
 | 13.3 | [KAN-98](https://umeshshivakanthprojects.atlassian.net/browse/KAN-98) | File stores (prefs, schedules, outcomes, ledgers) import | v1-1 |
 | **E14** | [KAN-18](https://umeshshivakanthprojects.atlassian.net/browse/KAN-18) | Equity platform and walls | ledger |
@@ -118,6 +119,7 @@ Mirror of the ticket tree in Jira project **Quorum (KAN)**. The ticket tree is t
 | 16.3 | [KAN-116](https://umeshshivakanthprojects.atlassian.net/browse/KAN-116) | Entry form + rule strip + write-time walls | ledger |
 | 16.4 | [KAN-117](https://umeshshivakanthprojects.atlassian.net/browse/KAN-117) | Open cards + stop-only-favourable + time-stop | ledger |
 | 16.5 | [KAN-118](https://umeshshivakanthprojects.atlassian.net/browse/KAN-118) | Close + P&L + counters | ledger |
+| 16.6 | [KAN-120](https://umeshshivakanthprojects.atlassian.net/browse/KAN-120) | SQL Server to Ledger tables import (split from 13.1) | ledger |
 | **E17** | [KAN-21](https://umeshshivakanthprojects.atlassian.net/browse/KAN-21) | Research strategies via plug-ins | post-v1 |
 
 Dependency links in Jira: E0 blocks E1, E1 blocks E14, 9.1 blocks 7.7.

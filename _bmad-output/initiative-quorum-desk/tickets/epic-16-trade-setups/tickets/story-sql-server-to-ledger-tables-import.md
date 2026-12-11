@@ -7,6 +7,9 @@ after: [5, epic-15-sip-worthy]
 refined: false
 hitl: false
 risk: medium
+tracker_id: "KAN-120"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-120"
+tracker_status: backlog
 ---
 
 # SQL Server to Ledger tables import

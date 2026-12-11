@@ -7,6 +7,9 @@ after: [1]
 refined: false
 hitl: false
 risk: high
+tracker_id: "KAN-119"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-119"
+tracker_status: backlog
 ---
 
 # Reversal Watch: banner, 30-minute contrarian block, alert
