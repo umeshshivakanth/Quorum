@@ -9,7 +9,7 @@ covers: []
 okrs: []
 invariants: []
 context: []
-after: ["1.7"]
+after: ["KAN-79"]
 refined: false
 tracker_status: backlog
 hitl: false
