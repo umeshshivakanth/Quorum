@@ -1,3 +1,5 @@
+> **Superseded (2026-12-11):** this config is for BMAD v4. The current BMAD uses a ticket tree and has no Scrum Master. See `bmad-agents.md`.
+
 # BMAD setup for this repo
 
 The planning documents are already sharded, so the BMAD agents can work from them directly.
