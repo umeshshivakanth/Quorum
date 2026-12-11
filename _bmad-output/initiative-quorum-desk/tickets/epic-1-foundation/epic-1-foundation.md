@@ -18,24 +18,24 @@ risk: low
 
 ## Description
 
-a running, secured skeleton. Local Docker stack, CI with secret scanning, app login with 2FA, daily Kite connect, instrument catalogue, market calendar, clock abstraction, settings and a health page. After this epic the owner can log in, connect Kite and see a health page that shows broker status. There are no market features yet.
+A running, secured skeleton. Local Docker stack, CI with secret scanning, app login with 2FA, daily Kite connect, instrument catalogue, market calendar, clock abstraction, settings and a health page. After this epic the owner can log in, connect Kite and see a health page that shows broker status. There are no market features yet.
 
 Release: **MVP (Quorum Desk v1, phase 1 local)**. PRD epic number: **1**.
 
 ## Outcome
 
-the owner can log in, connect Kite and see a health page that shows broker status. There are no market features yet.
+The owner can log in, connect Kite and see a health page that shows broker status. There are no market features yet.
 
 ## Story Coverage Matrix
 
-| Story | Chunky Vertical Slice | Requirements Covered | Binding Invariants | OKRs Moved |
-| --- | --- | --- | --- | --- |
-| **S1** | 1.1 Monorepo scaffold, CI and local Docker stack | | | |
-| **S2** | 1.2 Clock, calendar and IST time handling | | | |
-| **S3** | 1.3 App user authentication with 2FA | | | |
-| **S4** | 1.4 Daily Kite connect and token store | | | |
-| **S5** | 1.5 Instrument catalogue sync | | | |
-| **S6** | 1.6 Settings store and health page v1 | | | |
+| Story | Slice |
+| --- | --- |
+| **S1** | 1.1 Monorepo scaffold, CI and local Docker stack |
+| **S2** | 1.2 Clock, calendar and IST time handling |
+| **S3** | 1.3 App user authentication with 2FA |
+| **S4** | 1.4 Daily Kite connect and token store |
+| **S5** | 1.5 Instrument catalogue sync |
+| **S6** | 1.6 Settings store and health page v1 |
 
 ## References
 

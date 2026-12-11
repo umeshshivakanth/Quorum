@@ -22,22 +22,18 @@ FR-SIG-1..14, 16..20. Depends on Epic 9.1 (notification service) for reversal-wa
 
 Release: **MVP (Quorum Desk v1, phase 1 local)**. PRD epic number: **7**.
 
-## Outcome
-
-The owner can rely on this capability in the running product.
-
 ## Story Coverage Matrix
 
-| Story | Chunky Vertical Slice | Requirements Covered | Binding Invariants | OKRs Moved |
-| --- | --- | --- | --- | --- |
-| **S1** | 7.1 Signal model + store + ledger | | | |
-| **S2** | 7.2 Central emission gate (MTF, reversal block, cooldown, time rules, warm-up, dedup) with suppression log | | | |
-| **S3** | 7.3 Validation gate PASS/FAIL/ABSTAIN (shared lib) | | | |
-| **S4** | 7.4 Rules signals + direction state machine | | | |
-| **S5** | 7.5 PA and non-directional signals + NO_TRADE | | | |
-| **S6** | 7.6 Exit manager (precision exits, invalidation, trailing) | | | |
-| **S7** | 7.7 Outcome resolution + feedback loop | | | |
-| **S8** | 7.8 Strategy plug-in contract + shadow mode | | | |
+| Story | Slice |
+| --- | --- |
+| **S1** | 7.1 Signal model + store + ledger |
+| **S2** | 7.2 Central emission gate (MTF, reversal block, cooldown, time rules, warm-up, dedup) with suppression log |
+| **S3** | 7.3 Validation gate PASS/FAIL/ABSTAIN (shared lib) |
+| **S4** | 7.4 Rules signals + direction state machine |
+| **S5** | 7.5 PA and non-directional signals + NO_TRADE |
+| **S6** | 7.6 Exit manager (precision exits, invalidation, trailing) |
+| **S7** | 7.7 Outcome resolution + feedback loop |
+| **S8** | 7.8 Strategy plug-in contract + shadow mode |
 
 ## References
 

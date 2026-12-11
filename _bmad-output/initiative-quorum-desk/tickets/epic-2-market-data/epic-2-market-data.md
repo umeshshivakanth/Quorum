@@ -18,25 +18,25 @@ risk: high
 
 ## Description
 
-a stateful engine that streams live data, builds candles across timeframes, manages session lifecycle (seed, warm-up, day reset), records what it saw, and can replay a recorded day through the same code. After this epic the engine runs all day and its state can be inspected through gRPC and the health page.
+A stateful engine that streams live data, builds candles across timeframes, manages session lifecycle (seed, warm-up, day reset), records what it saw, and can replay a recorded day through the same code. After this epic the engine runs all day and its state can be inspected through gRPC and the health page.
 
 Release: **MVP (Quorum Desk v1, phase 1 local)**. PRD epic number: **2**.
 
 ## Outcome
 
-the engine runs all day and its state can be inspected through gRPC and the health page.
+The engine runs all day and its state can be inspected through gRPC and the health page.
 
 ## Story Coverage Matrix
 
-| Story | Chunky Vertical Slice | Requirements Covered | Binding Invariants | OKRs Moved |
-| --- | --- | --- | --- | --- |
-| **S1** | 2.1 Market feed: tick ingest and reconnect | | | |
-| **S2** | 2.2 Session actor and options-chain window | | | |
-| **S3** | 2.3 Candle builder and multi-timeframe aggregation | | | |
-| **S4** | 2.4 Session lifecycle: seed, warm-up and day reset | | | |
-| **S5** | 2.5 Recorder and replay feed | | | |
-| **S6** | 2.6 ALL mode and index switching | | | |
-| **S7** | 2.7 Recorded-day importer from the legacy corpus | | | |
+| Story | Slice |
+| --- | --- |
+| **S1** | 2.1 Market feed: tick ingest and reconnect |
+| **S2** | 2.2 Session actor and options-chain window |
+| **S3** | 2.3 Candle builder and multi-timeframe aggregation |
+| **S4** | 2.4 Session lifecycle: seed, warm-up and day reset |
+| **S5** | 2.5 Recorder and replay feed |
+| **S6** | 2.6 ALL mode and index switching |
+| **S7** | 2.7 Recorded-day importer from the legacy corpus |
 
 ## References
 

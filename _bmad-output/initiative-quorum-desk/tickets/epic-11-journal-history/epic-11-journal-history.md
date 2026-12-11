@@ -22,18 +22,14 @@ FR-JR-1..4, FR-TH-1..2, exports.
 
 Release: **MVP (Quorum Desk v1, phase 1 local)**. PRD epic number: **11**.
 
-## Outcome
-
-The owner can rely on this capability in the running product.
-
 ## Story Coverage Matrix
 
-| Story | Chunky Vertical Slice | Requirements Covered | Binding Invariants | OKRs Moved |
-| --- | --- | --- | --- | --- |
-| **S1** | 11.1 Journal CRUD + tags + context capture | | | |
-| **S2** | 11.2 Pull-from-Kite import | | | |
-| **S3** | 11.3 Trade history + filters + export | | | |
-| **S4** | 11.4 Analytics panel | | | |
+| Story | Slice |
+| --- | --- |
+| **S1** | 11.1 Journal CRUD + tags + context capture |
+| **S2** | 11.2 Pull-from-Kite import |
+| **S3** | 11.3 Trade history + filters + export |
+| **S4** | 11.4 Analytics panel |
 
 ## References
 

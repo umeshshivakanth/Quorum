@@ -22,18 +22,14 @@ risk: medium
 
 Release: **Track 2 (Quorum Ledger)**. PRD epic number: **14**.
 
-## Outcome
-
-The owner can rely on this capability in the running product.
-
 ## Story Coverage Matrix
 
-| Story | Chunky Vertical Slice | Requirements Covered | Binding Invariants | OKRs Moved |
-| --- | --- | --- | --- | --- |
-| **S1** | 14.1 Equity schema + wall enforcer + audit | | | |
-| **S2** | 14.2 ASM fetch job + banner | | | |
-| **S3** | 14.3 Ledger transfers (24-h cool-off, transactional) | | | |
-| **S4** | 14.4 Mode-switch speed bump | | | |
+| Story | Slice |
+| --- | --- |
+| **S1** | 14.1 Equity schema + wall enforcer + audit |
+| **S2** | 14.2 ASM fetch job + banner |
+| **S3** | 14.3 Ledger transfers (24-h cool-off, transactional) |
+| **S4** | 14.4 Mode-switch speed bump |
 
 ## References
 

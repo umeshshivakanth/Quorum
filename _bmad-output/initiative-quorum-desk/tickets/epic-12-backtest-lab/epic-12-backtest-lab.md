@@ -22,19 +22,15 @@ FR-BT-1..6.
 
 Release: **v1.1**. PRD epic number: **12**.
 
-## Outcome
-
-The owner can rely on this capability in the running product.
-
 ## Story Coverage Matrix
 
-| Story | Chunky Vertical Slice | Requirements Covered | Binding Invariants | OKRs Moved |
-| --- | --- | --- | --- | --- |
-| **S1** | 12.1 Historical fetch + corpus integrity check (gaps, folder typos) | | | |
-| **S2** | 12.2 Replay runner on the live engine with injected clock | | | |
-| **S3** | 12.3 Premium-plane P&L + friction model | | | |
-| **S4** | 12.4 Results UI (cards, equity curve, trades) + export | | | |
-| **S5** | 12.5 Variants (ticks, edge filter, VPA) | | | |
+| Story | Slice |
+| --- | --- |
+| **S1** | 12.1 Historical fetch + corpus integrity check (gaps, folder typos) |
+| **S2** | 12.2 Replay runner on the live engine with injected clock |
+| **S3** | 12.3 Premium-plane P&L + friction model |
+| **S4** | 12.4 Results UI (cards, equity curve, trades) + export |
+| **S5** | 12.5 Variants (ticks, edge filter, VPA) |
 
 ## References
 

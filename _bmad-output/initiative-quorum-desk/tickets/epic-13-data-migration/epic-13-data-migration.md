@@ -22,17 +22,13 @@ FR-DATA-6.
 
 Release: **v1.1**. PRD epic number: **13**.
 
-## Outcome
-
-The owner can rely on this capability in the running product.
-
 ## Story Coverage Matrix
 
-| Story | Chunky Vertical Slice | Requirements Covered | Binding Invariants | OKRs Moved |
-| --- | --- | --- | --- | --- |
-| **S1** | 13.1 SQL Server → new DB import | | | |
-| **S2** | 13.2 Bulk HistoricalFixtures import (validated, deduped; extends the curated importer from 2.7) | | | |
-| **S3** | 13.3 File stores (prefs, schedules, outcomes, ledgers) import | | | |
+| Story | Slice |
+| --- | --- |
+| **S1** | 13.1 SQL Server → new DB import |
+| **S2** | 13.2 Bulk HistoricalFixtures import (validated, deduped; extends the curated importer from 2.7) |
+| **S3** | 13.3 File stores (prefs, schedules, outcomes, ledgers) import |
 
 ## References
 

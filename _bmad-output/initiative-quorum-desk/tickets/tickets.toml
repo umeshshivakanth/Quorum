@@ -3,14 +3,14 @@
 id = 0
 slug = "epic-0-broker-spike"
 title = "Spike: de-risk the broker integration"
-description = "prove, in 1–2 days and before any production code, that the riskiest external assumptions hold: the Kite .NET SDK works on .NET 10, OAuth works with a localhost redirect, and the WebSocket can carry the instruments Quorum needs. The output is evidence, not product code. Spike code lives in `spikes/` and is deleted after the report is accepted."
+description = "Prove, in 1–2 days and before any production code, that the riskiest external assumptions hold: the Kite .NET SDK works on .NET 10, OAuth works with a localhost redirect, and the WebSocket can carry the instruments Quorum needs. The output is evidence, not product code. Spike code lives in `spikes/` and is deleted after the report is accepted."
 covers = []
 
 [[epic]]
 id = 1
 slug = "epic-1-foundation"
 title = "Foundation, app auth and broker connectivity"
-description = "a running, secured skeleton. Local Docker stack, CI with secret scanning, app login with 2FA, daily Kite connect, instrument catalogue, market calendar, clock abstraction, settings and a health page. After this epic the owner can log in, connect Kite and see a health page that shows broker status. There are no market features yet."
+description = "A running, secured skeleton. Local Docker stack, CI with secret scanning, app login with 2FA, daily Kite connect, instrument catalogue, market calendar, clock abstraction, settings and a health page. After this epic the owner can log in, connect Kite and see a health page that shows broker status. There are no market features yet."
 covers = []
 after = [{ epic = 0, needs = "Epic 0 complete" }]
 
@@ -18,14 +18,14 @@ after = [{ epic = 0, needs = "Epic 0 complete" }]
 id = 2
 slug = "epic-2-market-data"
 title = "Market data engine"
-description = "a stateful engine that streams live data, builds candles across timeframes, manages session lifecycle (seed, warm-up, day reset), records what it saw, and can replay a recorded day through the same code. After this epic the engine runs all day and its state can be inspected through gRPC and the health page."
+description = "A stateful engine that streams live data, builds candles across timeframes, manages session lifecycle (seed, warm-up, day reset), records what it saw, and can replay a recorded day through the same code. After this epic the engine runs all day and its state can be inspected through gRPC and the health page."
 covers = []
 
 [[epic]]
 id = 3
 slug = "epic-3-composite-analytics"
 title = "Composite engine and options analytics"
-description = "compute the full trend composite, confidence, gamma risk, regime and options analytics every 30 s per underlying, with the legacy behaviour reproduced where it was right and corrected where the audit showed it was wrong. After this epic, every number the cockpit will show exists in the engine's `FactorCycle` stream."
+description = "Compute the full trend composite, confidence, gamma risk, regime and options analytics every 30 s per underlying, with the legacy behaviour reproduced where it was right and corrected where the audit showed it was wrong. After this epic, every number the cockpit will show exists in the engine's `FactorCycle` stream."
 covers = []
 
 [[epic]]

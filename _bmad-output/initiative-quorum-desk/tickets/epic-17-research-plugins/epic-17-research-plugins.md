@@ -22,15 +22,11 @@ CRT/FVG + auto-tuner, Hero/Zero + TripleGreen + exit cascade, Reversal entry, Ke
 
 Release: **Post-v1**. PRD epic number: **17**.
 
-## Outcome
-
-The owner can rely on this capability in the running product.
-
 ## Story Coverage Matrix
 
-| Story | Chunky Vertical Slice | Requirements Covered | Binding Invariants | OKRs Moved |
-| --- | --- | --- | --- | --- |
-| — | No stories yet; sliced when the epic is planned | | | |
+| Story | Slice |
+| --- | --- |
+| — | No stories yet; Sofia slices this epic when it is planned |
 
 ## References
 
