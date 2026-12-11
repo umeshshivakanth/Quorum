@@ -1,0 +1,98 @@
+# Stories of PRD epic 8. Table order is build order; ref = "8.<id>".
+
+[[entry]]
+id = 1
+type = "story"
+title = "Broker mock + order service (market, DAY, NFO) with fill reconciliation"
+description = "Broker mock + order service (market, DAY, NFO) with fill reconciliation."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Order ticket + confirmation UX"
+description = "Order ticket + confirmation UX."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 3
+type = "story"
+title = "Pre-trade guards (time, kill switch, VIX, risk cap)"
+description = "Pre-trade guards (time, kill switch, VIX, risk cap)."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 4
+type = "story"
+title = "Trade book + broker sync"
+description = "Trade book + broker sync."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 5
+type = "story"
+title = "Auto exits (SL, target, trail, MIS 15:15, close-all)"
+description = "Auto exits (SL, target, trail, MIS 15:15, close-all)."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 6
+type = "story"
+title = "Multi-leg strategies with leg-failure handling"
+description = "Multi-leg strategies with leg-failure handling."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 7
+type = "story"
+title = "Risk panel + kill-switch reset audit"
+description = "Risk panel + kill-switch reset audit."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 8
+type = "story"
+title = "Phase 2 only: live Kite orders from the static IP, algo tagging if required, first live order approved by the owner (O5). Until then, orders use `MockBroker`"
+description = "Phase 2 only: live Kite orders from the static IP, algo tagging if required, first live order approved by the owner (O5). Until then, orders use `MockBroker`."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = true
+risk = "high"
+refine = true
+

@@ -1,0 +1,62 @@
+# Stories of PRD epic 12. Table order is build order; ref = "12.<id>".
+
+[[entry]]
+id = 1
+type = "story"
+title = "Historical fetch + corpus integrity check (gaps, folder typos)"
+description = "Historical fetch + corpus integrity check (gaps, folder typos)."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Replay runner on the live engine with injected clock"
+description = "Replay runner on the live engine with injected clock."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 3
+type = "story"
+title = "Premium-plane P&L + friction model"
+description = "Premium-plane P&L + friction model."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 4
+type = "story"
+title = "Results UI (cards, equity curve, trades) + export"
+description = "Results UI (cards, equity curve, trades) + export."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 5
+type = "story"
+title = "Variants (ticks, edge filter, VPA)"
+description = "Variants (ticks, edge filter, VPA)."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+

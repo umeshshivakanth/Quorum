@@ -1,0 +1,134 @@
+# Stories of PRD epic 15. Table order is build order; ref = "15.<id>".
+
+[[entry]]
+id = 1
+type = "story"
+title = "Fundamentals provider chain + cache"
+description = "Fundamentals provider chain + cache."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Screener form + verdict"
+description = "Screener form + verdict."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 3
+type = "story"
+title = "New SIP draft + frozen thesis + print template + activation ritual"
+description = "New SIP draft + frozen thesis + print template + activation ritual."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 4
+type = "story"
+title = "Active cards + L4/L5/L6 auto triggers"
+description = "Active cards + L4/L5/L6 auto triggers."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 5
+type = "story"
+title = "Quarterly review + 48-h exit"
+description = "Quarterly review + 48-h exit."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 6
+type = "story"
+title = "§5 case backtest"
+description = "§5 case backtest."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 7
+type = "story"
+title = "§6 sector scan + ranking + baselines + transitions"
+description = "§6 sector scan + ranking + baselines + transitions."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 8
+type = "story"
+title = "§7 multi-sector + digest"
+description = "§7 multi-sector + digest."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 9
+type = "story"
+title = "§8 schedules"
+description = "§8 schedules."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 10
+type = "story"
+title = "Score history + top-picks widget"
+description = "Score history + top-picks widget."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 11
+type = "story"
+title = "Annual journals (print)"
+description = "Annual journals (print)."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+

@@ -1,0 +1,14 @@
+# BMAD v7 ticket store: Jira Cloud. Layered over bmad-agent-po/config/jira-ticketing.toml.
+# The repo's _bmad-output tree is written first; Sofia publishes it to Jira and mirrors status back.
+[tickets]
+store = "jira"
+key = "KAN"
+site = "https://umeshshivakanthprojects.atlassian.net"
+publication = "at_inception"
+
+[tickets.status]
+backlog = "To Do"
+in-progress = "In Progress"
+review = "In Review"
+done = "Done"
+dropped = "Done"

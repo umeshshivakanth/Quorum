@@ -1,0 +1,86 @@
+# Stories of PRD epic 3. Table order is build order; ref = "3.<id>".
+
+[[entry]]
+id = 1
+type = "story"
+title = "Eight factor calculators with explicit weights"
+description = "As the trader, I want each factor computed independently and visibly, so that I can see why the composite says what it says (FR-TE-1, FR-TE-2)."
+verify = "Every acceptance criterion in the story file passes."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Composite, EMA smoothing and labels"
+description = "As the trader, I want a single −100..+100 composite with stable labels, so that the headline direction doesn't flicker (FR-TE-3, FR-TE-8)."
+verify = "Every acceptance criterion in the story file passes."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 3
+type = "story"
+title = "Signal confidence calculator"
+description = "As the trader, I want a confidence number that reflects real agreement among the factors, so that \"Strong\" on weak agreement is visible as weak (FR-TE-4)."
+verify = "Every acceptance criterion in the story file passes."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 4
+type = "story"
+title = "OI, PCR, max pain, walls and divergence"
+description = "As the trader, I want the options-positioning picture computed each cycle, so that I know where support and resistance sit (FR-OA-1..5, FR-OA-7)."
+verify = "Every acceptance criterion in the story file passes."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 5
+type = "story"
+title = "Gamma exposure, gamma risk and position Greeks"
+description = "As the trader, I want dealer gamma and my own Greeks, so that I know when the market may pin or whip and what my positions are exposed to (FR-TE-5, FR-OA-2, FR-OA-12)."
+verify = "Every acceptance criterion in the story file passes."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 6
+type = "story"
+title = "IV rank, expected move, pin risk, relative strength and correlation"
+description = "As the trader, I want the volatility and cross-index context, so that I know whether a move has room left (FR-OA-6, FR-OA-8..11, FR-OA-13, FR-MD-6)."
+verify = "Every acceptance criterion in the story file passes."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 7
+type = "story"
+title = "Regime classifier with hysteresis and recommendation text"
+description = "As the trader, I want a stable regime label and a plain-language recommendation, so that I know which playbook applies right now (FR-TE-6, FR-TE-7, FR-TE-9, FR-TE-10)."
+verify = "Every acceptance criterion in the story file passes."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+

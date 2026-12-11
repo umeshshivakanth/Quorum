@@ -1,0 +1,98 @@
+# Stories of PRD epic 7. Table order is build order; ref = "7.<id>".
+
+[[entry]]
+id = 1
+type = "story"
+title = "Signal model + store + ledger"
+description = "Signal model + store + ledger."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Central emission gate (MTF, reversal block, cooldown, time rules, warm-up, dedup) with suppression log"
+description = "Central emission gate (MTF, reversal block, cooldown, time rules, warm-up, dedup) with suppression log."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 3
+type = "story"
+title = "Validation gate PASS/FAIL/ABSTAIN (shared lib)"
+description = "Validation gate PASS/FAIL/ABSTAIN (shared lib)."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 4
+type = "story"
+title = "Rules signals + direction state machine"
+description = "Rules signals + direction state machine."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 5
+type = "story"
+title = "PA and non-directional signals + NO_TRADE"
+description = "PA and non-directional signals + NO_TRADE."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 6
+type = "story"
+title = "Exit manager (precision exits, invalidation, trailing)"
+description = "Exit manager (precision exits, invalidation, trailing)."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 7
+type = "story"
+title = "Outcome resolution + feedback loop"
+description = "Outcome resolution + feedback loop."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = ["9.1"]
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 8
+type = "story"
+title = "Strategy plug-in contract + shadow mode"
+description = "Strategy plug-in contract + shadow mode."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+

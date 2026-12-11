@@ -1,5 +1,5 @@
 # 11. Epics (BMAD)
-Sequenced so each epic leaves a deployable increment. Each story's acceptance criteria should reference the FR ids above. Epics 0–3 have full stories with acceptance criteria in `docs/prd/epic-*.md`. The other epics list their stories here; the SM writes their ACs one epic ahead of development.
+Sequenced so each epic leaves a deployable increment. Each story's acceptance criteria should reference the FR ids above. Epics 0–3 have full stories with acceptance criteria in `docs/prd/epic-*.md`. The other epics list their stories here; Sofia (BMAD v7 Product Owner) refines their ACs one epic ahead of development. **Tracking source of truth:** `_bmad-output/initiative-quorum-desk/` (BMAD v7 ticket tree), mirrored to Jira project KAN.
 
 ## 11.0 Owner tasks (only the owner can do these)
 

@@ -1,0 +1,86 @@
+# Stories of PRD epic 4. Table order is build order; ref = "4.<id>".
+
+[[entry]]
+id = 1
+type = "story"
+title = "Realtime channel + client store"
+description = "Realtime channel + client store."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Decision strip + header"
+description = "Decision strip + header."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 3
+type = "story"
+title = "Factor / composite / recommendation widgets"
+description = "Factor / composite / recommendation widgets."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 4
+type = "story"
+title = "Options analytics widgets (OI, OI change, gamma heatmap)"
+description = "Options analytics widgets (OI, OI change, gamma heatmap)."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 5
+type = "story"
+title = "Global cues + info strip"
+description = "Global cues + info strip."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 6
+type = "story"
+title = "Layout customisation"
+description = "Layout customisation."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 7
+type = "story"
+title = "Logs and history panels"
+description = "Logs and history panels."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+

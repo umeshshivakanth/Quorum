@@ -1,0 +1,26 @@
+# Stories of PRD epic 0. Table order is build order; ref = "0.<id>".
+
+[[entry]]
+id = 1
+type = "story"
+title = "Kite SDK, OAuth and REST smoke test on .NET 10"
+description = "As the developer, I want to confirm the Kite SDK and the OAuth flow work on .NET 10 from my machine, so that the engine adapter design in the architecture is valid."
+verify = "Every acceptance criterion in the story file passes."
+covers = []
+after = []
+hitl = true
+risk = "high"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "WebSocket capacity and tick-shape measurement"
+description = "As the developer, I want to know how many instruments one WebSocket connection can carry and what tick rate to expect, so that chain windows and ALL mode are sized correctly."
+verify = "Every acceptance criterion in the story file passes."
+covers = []
+after = []
+hitl = true
+risk = "high"
+refine = true
+

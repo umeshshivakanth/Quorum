@@ -1,0 +1,62 @@
+# Stories of PRD epic 6. Table order is build order; ref = "6.<id>".
+
+[[entry]]
+id = 1
+type = "story"
+title = "PA primitives library (levels, indicators, patterns)"
+description = "PA primitives library (levels, indicators, patterns)."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Brooks / Coulling / Natenberg / Connors voters"
+description = "Brooks / Coulling / Natenberg / Connors voters."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 3
+type = "story"
+title = "Swing / structure / MTF cascade (enforced)"
+description = "Swing / structure / MTF cascade (enforced)."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 4
+type = "story"
+title = "HTF targets + liquidity stops"
+description = "HTF targets + liquidity stops."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 5
+type = "story"
+title = "PA display panels"
+description = "PA display panels."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+

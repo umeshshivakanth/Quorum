@@ -1,6 +1,6 @@
 # BMAD agents: who does what on Quorum
 
-Checked against the BMAD docs on 2026-12-11 (docs.bmad-method.org/reference/skills-and-agents, /ticket-tree, /map-your-tracker).
+Checked against **BMAD Method v7.2.1** (latest on npm, released 2026-12-07) and its docs on 2026-12-11 (docs.bmad-method.org/reference/skills-and-agents, /ticket-tree, /map-your-tracker).
 
 ## Correction to our earlier setup
 
@@ -46,6 +46,12 @@ Useful skills: `bmad-build` (plan, code, review, verify one story), `bmad-code-r
 | done | Done |
 | dropped | Done, resolution Won't Do |
 
-## Where "Feature" fits
+## Hierarchy (decided 2026-12-11)
 
-BMAD has no Feature level. Jira on the Free and Standard plans has Epic > Story > Sub-task only. A Feature level between Epic and Story needs either Jira Premium (custom hierarchy) or a tag on each story. Decision pending; see the thread.
+Epic > Story only. No Feature level. The initiative (`initiative-quorum-desk`) stays local because free Jira has nothing above Epic.
+
+## Where things live
+
+- Ticket tree: `_bmad-output/initiative-quorum-desk/` (`tickets/tickets.toml` lists epics; each `epic-*/tickets/` holds its `tickets.toml` and `story-*.md` files).
+- Jira mirror config: `_bmad/custom/ticketing-store-config.toml` (project KAN).
+- To install the BMAD v7 skills locally: `npx bmad-method install` in the repo root, then talk to Sofia (`bmad-agent-po`), e.g. "What's ready?" or "Refine story 0.1".

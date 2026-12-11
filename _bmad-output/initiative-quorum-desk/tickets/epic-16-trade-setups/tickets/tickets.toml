@@ -1,0 +1,62 @@
+# Stories of PRD epic 16. Table order is build order; ref = "16.<id>".
+
+[[entry]]
+id = 1
+type = "story"
+title = "Corpus banner + loss caps + resets"
+description = "Corpus banner + loss caps + resets."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Scanner (5 setups + stage-1 rejects)"
+description = "Scanner (5 setups + stage-1 rejects)."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 3
+type = "story"
+title = "Entry form + rule strip + write-time walls"
+description = "Entry form + rule strip + write-time walls."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 4
+type = "story"
+title = "Open cards + stop-only-favourable + time-stop"
+description = "Open cards + stop-only-favourable + time-stop."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 5
+type = "story"
+title = "Close + P&L + counters"
+description = "Close + P&L + counters."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true
+

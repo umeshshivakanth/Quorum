@@ -1,0 +1,31 @@
+---
+tracker_id: ""
+remote: ""
+id: 4
+type: story
+title: "Trade book + broker sync"
+parent: "epic-8-orders-risk"
+covers: []
+okrs: []
+invariants: []
+context: []
+after: []
+refined: false
+hitl: false
+risk: high
+---
+
+# Trade book + broker sync
+
+## Description
+
+Trade book + broker sync. Scope from the PRD epic description: FR-ORD-1..11.
+
+## Requirements
+
+Verify: To be written when Sofia refines this story.
+
+## References
+
+- parent — _bmad-output/initiative-quorum-desk/tickets/epic-8-orders-risk/epic-8-orders-risk.md
+- prd — docs/prd/epic-list.md

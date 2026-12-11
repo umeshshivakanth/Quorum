@@ -1,0 +1,129 @@
+# Quorum Desk epics. Table order is build order. Ids match the PRD epic numbers.
+[[epic]]
+id = 0
+slug = "epic-0-broker-spike"
+title = "Spike: de-risk the broker integration"
+description = "prove, in 1–2 days and before any production code, that the riskiest external assumptions hold: the Kite .NET SDK works on .NET 10, OAuth works with a localhost redirect, and the WebSocket can carry the instruments Quorum needs. The output is evidence, not product code. Spike code lives in `spikes/` and is deleted after the report is accepted."
+covers = []
+
+[[epic]]
+id = 1
+slug = "epic-1-foundation"
+title = "Foundation, app auth and broker connectivity"
+description = "a running, secured skeleton. Local Docker stack, CI with secret scanning, app login with 2FA, daily Kite connect, instrument catalogue, market calendar, clock abstraction, settings and a health page. After this epic the owner can log in, connect Kite and see a health page that shows broker status. There are no market features yet."
+covers = []
+after = [{ epic = 0, needs = "Epic 0 complete" }]
+
+[[epic]]
+id = 2
+slug = "epic-2-market-data"
+title = "Market data engine"
+description = "a stateful engine that streams live data, builds candles across timeframes, manages session lifecycle (seed, warm-up, day reset), records what it saw, and can replay a recorded day through the same code. After this epic the engine runs all day and its state can be inspected through gRPC and the health page."
+covers = []
+
+[[epic]]
+id = 3
+slug = "epic-3-composite-analytics"
+title = "Composite engine and options analytics"
+description = "compute the full trend composite, confidence, gamma risk, regime and options analytics every 30 s per underlying, with the legacy behaviour reproduced where it was right and corrected where the audit showed it was wrong. After this epic, every number the cockpit will show exists in the engine's `FactorCycle` stream."
+covers = []
+
+[[epic]]
+id = 4
+slug = "epic-4-live-cockpit"
+title = "Live cockpit UI"
+description = "Dashboard widgets, realtime transport, staleness indicators, layout customisation, logs panel."
+covers = []
+
+[[epic]]
+id = 5
+slug = "epic-5-chart-workspace"
+title = "Chart workspace"
+description = "FR-CH-1..11."
+covers = []
+
+[[epic]]
+id = 6
+slug = "epic-6-price-action"
+title = "Price action and structure"
+description = "FR-PA (core subset), FR-MTF-1..4, voting panel."
+covers = []
+
+[[epic]]
+id = 7
+slug = "epic-7-signal-engine"
+title = "Signal engine with central gate"
+description = "FR-SIG-1..14, 16..20. Depends on Epic 9.1 (notification service) for reversal-watch and signal alerts; build 9.1 before 7.7, or stub it."
+covers = []
+
+[[epic]]
+id = 8
+slug = "epic-8-orders-risk"
+title = "Orders, positions and risk"
+description = "FR-ORD-1..11."
+covers = []
+
+[[epic]]
+id = 9
+slug = "epic-9-alerts-reports"
+title = "Alerts and reports"
+description = "FR-AL-1..5, EOD daily summary, PA/pivot snapshot."
+covers = []
+
+[[epic]]
+id = 10
+slug = "epic-10-premarket-ai"
+title = "Pre-market and AI advisor"
+description = "FR-PM-1..6, FR-AI-1..5."
+covers = []
+
+[[epic]]
+id = 11
+slug = "epic-11-journal-history"
+title = "Journal, history and analytics"
+description = "FR-JR-1..4, FR-TH-1..2, exports."
+covers = []
+
+[[epic]]
+id = 12
+slug = "epic-12-backtest-lab"
+title = "Backtest lab (parity-first)"
+description = "FR-BT-1..6."
+covers = []
+
+[[epic]]
+id = 13
+slug = "epic-13-data-migration"
+title = "Data migration"
+description = "FR-DATA-6."
+covers = []
+
+[[epic]]
+id = 14
+slug = "epic-14-equity-walls"
+title = "Equity platform and walls"
+description = "(separate track; can run in parallel after Epic 1). FR-WALL-1..8, ASM, event calendar, corpus and ledger with transactions."
+covers = []
+after = [{ epic = 1, needs = "Epic 1 complete" }]
+
+[[epic]]
+id = 15
+slug = "epic-15-sip-worthy"
+title = "SIP-Worthy"
+description = "FR-SIP-1..13."
+covers = []
+
+[[epic]]
+id = 16
+slug = "epic-16-trade-setups"
+title = "Trade Setups"
+description = "FR-TS-1..7."
+covers = []
+
+[[epic]]
+id = 17
+slug = "epic-17-research-plugins"
+title = "Research strategies via plug-ins"
+description = "CRT/FVG + auto-tuner, Hero/Zero + TripleGreen + exit cascade, Reversal entry, Kell, Absorption/CVD, TPO/AVWAP/POC paper ledgers, ensemble and attribution analyzers. Each strategy enters in **shadow** with its own ledger, and is promoted only with backtest–live parity evidence."
+covers = []
+

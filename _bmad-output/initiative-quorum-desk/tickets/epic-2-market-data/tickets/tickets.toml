@@ -1,0 +1,86 @@
+# Stories of PRD epic 2. Table order is build order; ref = "2.<id>".
+
+[[entry]]
+id = 1
+type = "story"
+title = "Market feed: tick ingest and reconnect"
+description = "As the engine, I want a resilient Kite WebSocket feed, so that ticks reach the session actors even after network blips (FR-MD-3, NFR-REL-1)."
+verify = "Every acceptance criterion in the story file passes."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Session actor and options-chain window"
+description = "As the engine, I want one single-writer actor per underlying that owns the chain window, so that all state changes are serialised and races are impossible (architecture §2.5, FR-MD-3/4)."
+verify = "Every acceptance criterion in the story file passes."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 3
+type = "story"
+title = "Candle builder and multi-timeframe aggregation"
+description = "As the engine, I want candles at 1m, 5m, 15m, 1h and 1d built from ticks, so that every analytic uses the same bars (FR-PA-1)."
+verify = "Every acceptance criterion in the story file passes."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 4
+type = "story"
+title = "Session lifecycle: seed, warm-up and day reset"
+description = "As the trader, I want the engine to refuse to emit anything until it has enough history, and to start each day clean, so that cold starts and stale state can't produce false signals (FR-MD-10/11, FR-SIG-19, audit #4 and #9)."
+verify = "Every acceptance criterion in the story file passes."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 5
+type = "story"
+title = "Recorder and replay feed"
+description = "As the researcher, I want everything the engine sees recorded, and the ability to replay a day through the same actor, so that live and backtest can never drift apart (FR-MD-9, NFR-DET-2)."
+verify = "Every acceptance criterion in the story file passes."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 6
+type = "story"
+title = "ALL mode and index switching"
+description = "As the trader, I want to watch all three indices at once and switch focus quickly, so that I don't miss a move in BANKNIFTY while focused on NIFTY (FR-MD-1)."
+verify = "Every acceptance criterion in the story file passes."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 7
+type = "story"
+title = "Recorded-day importer from the legacy corpus"
+description = "As the researcher, I want a curated set of legacy fixture days converted to Quorum's replay format, so that replay, parity and regression tests have real data from day one (moved from Epic 13)."
+verify = "Every acceptance criterion in the story file passes."
+covers = []
+after = []
+hitl = false
+risk = "high"
+refine = true
+
