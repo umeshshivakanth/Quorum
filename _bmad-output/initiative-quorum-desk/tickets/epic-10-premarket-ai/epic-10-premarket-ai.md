@@ -9,7 +9,7 @@ okrs: []
 invariants: []
 sources: ["docs/prd/epic-list.md"]
 companions: []
-after: []
+after: ["epic-4-live-cockpit", "epic-9-alerts-reports"]
 refined: false
 risk: medium
 ---
@@ -34,8 +34,11 @@ Release: **v1.1**. PRD epic number: **10**.
 
 ## References
 
+- parent — _bmad-output/initiative-quorum-desk/initiative-quorum-desk.md, section Capabilities
 - prd — docs/prd/epic-list.md
 
 ## Notes
 
 - Assumption: requirements stay as PRD FR ids and story acceptance criteria until Sofia refines this epic into EARS requirements (`refined: false`).
+- Decision (2026-12-11): waits on Epic 4 (the cockpit that hosts the playbook); declared after tree validation.
+- Decision (2026-12-11): waits on Epic 9 (notification delivery for the morning brief); declared after tree validation.

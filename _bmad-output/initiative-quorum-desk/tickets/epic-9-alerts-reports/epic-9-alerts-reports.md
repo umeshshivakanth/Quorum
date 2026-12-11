@@ -32,6 +32,7 @@ Release: **MVP (Quorum Desk v1, phase 1 local)**. PRD epic number: **9**.
 
 ## References
 
+- parent — _bmad-output/initiative-quorum-desk/initiative-quorum-desk.md, section Capabilities
 - prd — docs/prd/epic-list.md
 
 ## Notes

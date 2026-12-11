@@ -38,9 +38,9 @@ The release value is also a Jira label on every epic and story.
 
 ## References
 
-- prd — docs/prd.md
+- prd — docs/prd/index.md
 - prd — docs/prd/epic-list.md, section 11.1 MVP definition
-- architecture — docs/architecture.md
+- architecture — docs/architecture/index.md
 
 ## Notes
 

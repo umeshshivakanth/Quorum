@@ -39,6 +39,7 @@ The owner can log in, connect Kite and see a health page that shows broker statu
 
 ## References
 
+- parent — _bmad-output/initiative-quorum-desk/initiative-quorum-desk.md, section Capabilities
 - prd — docs/prd/epic-list.md
 - prd — docs/prd/epic-1-foundation.md
 

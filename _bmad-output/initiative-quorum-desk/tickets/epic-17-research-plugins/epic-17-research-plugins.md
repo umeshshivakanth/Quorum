@@ -9,7 +9,7 @@ okrs: []
 invariants: []
 sources: ["docs/prd/epic-list.md"]
 companions: []
-after: []
+after: ["epic-7-signal-engine", "epic-12-backtest-lab"]
 refined: false
 risk: medium
 ---
@@ -30,8 +30,11 @@ Release: **Post-v1**. PRD epic number: **17**.
 
 ## References
 
+- parent — _bmad-output/initiative-quorum-desk/initiative-quorum-desk.md, section Capabilities
 - prd — docs/prd/epic-list.md
 
 ## Notes
 
 - Assumption: requirements stay as PRD FR ids and story acceptance criteria until Sofia refines this epic into EARS requirements (`refined: false`).
+- Decision (2026-12-11): waits on Epic 7 (plug-in contract and shadow mode (7.8)); declared after tree validation.
+- Decision (2026-12-11): waits on Epic 12 (backtest parity evidence); declared after tree validation.

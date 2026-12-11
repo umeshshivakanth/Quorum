@@ -9,7 +9,7 @@ okrs: []
 invariants: []
 sources: ["docs/prd/epic-list.md", "docs/prd/epic-2-market-data-engine.md"]
 companions: []
-after: []
+after: ["epic-1-foundation"]
 refined: false
 risk: high
 ---
@@ -40,9 +40,11 @@ The engine runs all day and its state can be inspected through gRPC and the heal
 
 ## References
 
+- parent — _bmad-output/initiative-quorum-desk/initiative-quorum-desk.md, section Capabilities
 - prd — docs/prd/epic-list.md
 - prd — docs/prd/epic-2-market-data-engine.md
 
 ## Notes
 
 - Assumption: requirements stay as PRD FR ids and story acceptance criteria until Sofia refines this epic into EARS requirements (`refined: false`).
+- Decision (2026-12-11): waits on Epic 1 (clock (1.2), Kite token store (1.4), instrument catalogue (1.5)); declared after tree validation.

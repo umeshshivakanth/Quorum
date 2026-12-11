@@ -9,7 +9,7 @@ okrs: []
 invariants: []
 sources: ["docs/prd/epic-list.md", "docs/prd/epic-3-composite-and-analytics.md"]
 companions: []
-after: []
+after: ["epic-2-market-data"]
 refined: false
 risk: high
 ---
@@ -40,9 +40,11 @@ Every number the cockpit will show exists in the engine's `FactorCycle` stream.
 
 ## References
 
+- parent — _bmad-output/initiative-quorum-desk/initiative-quorum-desk.md, section Capabilities
 - prd — docs/prd/epic-list.md
 - prd — docs/prd/epic-3-composite-and-analytics.md
 
 ## Notes
 
 - Assumption: requirements stay as PRD FR ids and story acceptance criteria until Sofia refines this epic into EARS requirements (`refined: false`).
+- Decision (2026-12-11): waits on Epic 2 (engine candles and replay; golden tests use days imported by 2.7); declared after tree validation.

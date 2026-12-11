@@ -22,6 +22,10 @@ Prove, in 1–2 days and before any production code, that the riskiest external 
 
 Release: **MVP (Quorum Desk v1, phase 1 local)**. PRD epic number: **0**.
 
+## Outcome
+
+A spike report and a go/no-go decision on the Kite .NET SDK (source: `docs/prd/epic-list.md`, Epic 0).
+
 ## Story Coverage Matrix
 
 | Story | Slice |
@@ -31,6 +35,7 @@ Release: **MVP (Quorum Desk v1, phase 1 local)**. PRD epic number: **0**.
 
 ## References
 
+- parent — _bmad-output/initiative-quorum-desk/initiative-quorum-desk.md, section Capabilities
 - prd — docs/prd/epic-list.md
 - prd — docs/prd/epic-0-spike-broker-integration.md
 

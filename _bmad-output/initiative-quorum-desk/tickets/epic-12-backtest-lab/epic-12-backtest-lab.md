@@ -9,7 +9,7 @@ okrs: []
 invariants: []
 sources: ["docs/prd/epic-list.md"]
 companions: []
-after: []
+after: ["epic-2-market-data", "epic-3-composite-analytics", "epic-7-signal-engine"]
 refined: false
 risk: medium
 ---
@@ -34,8 +34,12 @@ Release: **v1.1**. PRD epic number: **12**.
 
 ## References
 
+- parent — _bmad-output/initiative-quorum-desk/initiative-quorum-desk.md, section Capabilities
 - prd — docs/prd/epic-list.md
 
 ## Notes
 
 - Assumption: requirements stay as PRD FR ids and story acceptance criteria until Sofia refines this epic into EARS requirements (`refined: false`).
+- Decision (2026-12-11): waits on Epic 2 (replay feed (2.5)); declared after tree validation.
+- Decision (2026-12-11): waits on Epic 3 (composite and analytics); declared after tree validation.
+- Decision (2026-12-11): waits on Epic 7 (signal engine and gate); declared after tree validation.

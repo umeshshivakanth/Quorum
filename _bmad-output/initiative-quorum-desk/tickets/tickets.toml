@@ -20,6 +20,7 @@ slug = "epic-2-market-data"
 title = "Market data engine"
 description = "A stateful engine that streams live data, builds candles across timeframes, manages session lifecycle (seed, warm-up, day reset), records what it saw, and can replay a recorded day through the same code. After this epic the engine runs all day and its state can be inspected through gRPC and the health page."
 covers = []
+after = [{ epic = 1, needs = "Epic 1 complete: clock (1.2), Kite token store (1.4), instrument catalogue (1.5)" }]
 
 [[epic]]
 id = 3
@@ -27,6 +28,7 @@ slug = "epic-3-composite-analytics"
 title = "Composite engine and options analytics"
 description = "Compute the full trend composite, confidence, gamma risk, regime and options analytics every 30 s per underlying, with the legacy behaviour reproduced where it was right and corrected where the audit showed it was wrong. After this epic, every number the cockpit will show exists in the engine's `FactorCycle` stream."
 covers = []
+after = [{ epic = 2, needs = "Epic 2 complete: engine candles and replay; golden tests use days imported by 2.7" }]
 
 [[epic]]
 id = 4
@@ -34,6 +36,7 @@ slug = "epic-4-live-cockpit"
 title = "Live cockpit UI"
 description = "Dashboard widgets, realtime transport, staleness indicators, layout customisation, logs panel."
 covers = []
+after = [{ epic = 3, needs = "Epic 3 complete: the FactorCycle stream the cockpit renders" }]
 
 [[epic]]
 id = 5
@@ -41,6 +44,7 @@ slug = "epic-5-chart-workspace"
 title = "Chart workspace"
 description = "FR-CH-1..11."
 covers = []
+after = [{ epic = 2, needs = "Epic 2 complete: candles and history paging" }]
 
 [[epic]]
 id = 6
@@ -48,13 +52,15 @@ slug = "epic-6-price-action"
 title = "Price action and structure"
 description = "FR-PA (core subset), FR-MTF-1..4, voting panel."
 covers = []
+after = [{ epic = 2, needs = "Epic 2 complete: candles and multi-timeframe aggregation" }]
 
 [[epic]]
 id = 7
 slug = "epic-7-signal-engine"
 title = "Signal engine with central gate"
-description = "FR-SIG-1..14, 16..20. Depends on Epic 9.1 (notification service) for reversal-watch and signal alerts; build 9.1 before 7.7, or stub it."
+description = "FR-SIG-1..14, 16..20. Depends on Story 9.1 (notification service) for reversal-watch and signal alerts; 9.1 is built before 7.7."
 covers = []
+after = [{ epic = 3, needs = "Epic 3 complete: composite and confidence" }, { epic = 6, needs = "Epic 6 complete: MTF cascade (6.3) and PA primitives (6.1)" }, { epic = 9, needs = "Story 9.1 (notification service) done before Story 7.7" }]
 
 [[epic]]
 id = 8
@@ -62,6 +68,7 @@ slug = "epic-8-orders-risk"
 title = "Orders, positions and risk"
 description = "FR-ORD-1..11."
 covers = []
+after = [{ epic = 1, needs = "Epic 1 complete: Kite connect and instrument catalogue" }, { epic = 2, needs = "Epic 2 complete: live prices and session lifecycle" }]
 
 [[epic]]
 id = 9
@@ -76,6 +83,7 @@ slug = "epic-10-premarket-ai"
 title = "Pre-market and AI advisor"
 description = "FR-PM-1..6, FR-AI-1..5."
 covers = []
+after = [{ epic = 4, needs = "Epic 4 complete: the cockpit that hosts the playbook" }, { epic = 9, needs = "Epic 9 complete: notification delivery for the morning brief" }]
 
 [[epic]]
 id = 11
@@ -83,6 +91,7 @@ slug = "epic-11-journal-history"
 title = "Journal, history and analytics"
 description = "FR-JR-1..4, FR-TH-1..2, exports."
 covers = []
+after = [{ epic = 7, needs = "Epic 7 complete: signals to journal" }, { epic = 8, needs = "Epic 8 complete: trades to journal" }]
 
 [[epic]]
 id = 12
@@ -90,6 +99,7 @@ slug = "epic-12-backtest-lab"
 title = "Backtest lab (parity-first)"
 description = "FR-BT-1..6."
 covers = []
+after = [{ epic = 2, needs = "Epic 2 complete: replay feed (2.5)" }, { epic = 3, needs = "Epic 3 complete: composite and analytics" }, { epic = 7, needs = "Epic 7 complete: signal engine and gate" }]
 
 [[epic]]
 id = 13
@@ -97,6 +107,7 @@ slug = "epic-13-data-migration"
 title = "Data migration"
 description = "FR-DATA-6."
 covers = []
+after = [{ epic = 2, needs = "Epic 2 complete: the curated importer (2.7) that 13.2 extends" }]
 
 [[epic]]
 id = 14
@@ -112,6 +123,7 @@ slug = "epic-15-sip-worthy"
 title = "SIP-Worthy"
 description = "FR-SIP-1..13."
 covers = []
+after = [{ epic = 14, needs = "Epic 14 complete: wall enforcer, ledger and corpus" }]
 
 [[epic]]
 id = 16
@@ -119,6 +131,7 @@ slug = "epic-16-trade-setups"
 title = "Trade Setups"
 description = "FR-TS-1..7."
 covers = []
+after = [{ epic = 14, needs = "Epic 14 complete: wall enforcer, ledger and corpus" }]
 
 [[epic]]
 id = 17
@@ -126,4 +139,5 @@ slug = "epic-17-research-plugins"
 title = "Research strategies via plug-ins"
 description = "CRT/FVG + auto-tuner, Hero/Zero + TripleGreen + exit cascade, Reversal entry, Kell, Absorption/CVD, TPO/AVWAP/POC paper ledgers, ensemble and attribution analyzers. Each strategy enters in **shadow** with its own ledger, and is promoted only with backtest–live parity evidence."
 covers = []
+after = [{ epic = 7, needs = "Epic 7 complete: plug-in contract and shadow mode (7.8)" }, { epic = 12, needs = "Epic 12 complete: backtest parity evidence" }]
 

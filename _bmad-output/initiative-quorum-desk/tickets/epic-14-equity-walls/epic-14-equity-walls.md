@@ -33,6 +33,7 @@ Release: **Track 2 (Quorum Ledger)**. PRD epic number: **14**.
 
 ## References
 
+- parent — _bmad-output/initiative-quorum-desk/initiative-quorum-desk.md, section Capabilities
 - prd — docs/prd/epic-list.md
 
 ## Notes
