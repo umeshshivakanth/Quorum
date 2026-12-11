@@ -1,0 +1,2 @@
+# 18. Monitoring
+Metrics: tick lag, cycle duration, emissions/suppressions by reason, gate ABSTAIN rate per check, order latency and rejection rate, outbox backlog, external-source freshness, DB size, backup age. Alerts go to Telegram (ops channel): feed down for more than 60 s in market hours, no valid broker token at 09:05, cycle p95 over 2 s, outbox backlog over 50, backup older than 26 h. Dashboards are provisioned as code in `deploy/grafana/`.

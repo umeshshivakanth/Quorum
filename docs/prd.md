@@ -4,7 +4,7 @@ _Web rebuild of OptionsTrendDesk. Product family: **Quorum Desk** (intraday inde
 
 | Field | Value |
 |---|---|
-| Version | 0.3 (.NET 10 correction; architecture drafted in docs/architecture.md) |
+| Version | 0.4 (PO checklist fixes; sharded into docs/prd/) |
 | Date | 2026-12-11 |
 | Author | Claude (from a read-only analysis of `D:\GitHub\OptionsTrendDesk`, `master` @ `623910a`) |
 | Source app | OptionsTrendDesk — WPF / .NET 8 Windows desktop app (`net8.0-windows10.0.26100.0`) |
@@ -73,6 +73,7 @@ Size [C]: about 60k lines of C# in the main project, about 8.2k lines of XAML in
 | 2026-12-11 | 0.1 | Initial draft from code analysis | Claude |
 | 2026-12-11 | 0.2 | Owner accepted §13 recommendations; product named Quorum | Claude |
 | 2026-12-11 | 0.3 | Engine runtime corrected to .NET 10 LTS | Claude |
+| 2026-12-11 | 0.4 | PO checklist fixes: owner tasks, MVP line, Epic 0, fixture import moved to 2.7, local-Docker hosting, NFR-REL-4 phased | Claude |
 
 ---
 
@@ -134,7 +135,7 @@ Numbering: `FR-<MODULE>-<n>`. Every FR is written for the web app. "Source:" not
 - **FR-AUTH-1** [C] The system shall authenticate to Kite Connect with the OAuth redirect flow (login URL, then `request_token` on the redirect, then `access_token` via `GenerateSession` with the API secret). Source: `KiteAuthManager` uses a localhost redirect `http://127.0.0.1:8000/auth/callback`.
 - **FR-AUTH-2** [C] The system shall cache the access token for the trading day and reuse it across restarts. Source: persisted to `%APPDATA%\OptionsTrendDesk\kite_auth.json` [D].
 - **FR-AUTH-3** [C] When the token is missing or expired, the system shall stop the engine with a clear "re-login required" state instead of computing on zero data. Source: the engine skips with a status-bar message telling the user to clear the token in `appsettings.json` and restart. The web version must offer an in-app re-login button.
-- **FR-AUTH-4** [C → GAP] Source supports `LoginMode=Auto`: a headless TOTP login that posts the user id, password and TOTP to `kite.zerodha.com/api/login` and `/api/twofa`. **Decision needed**: drop it (recommended), or keep it only for self-hosting with the credentials in a vault and an explicit risk acceptance.
+- **FR-AUTH-4** [C → GAP] Source supports `LoginMode=Auto`: a headless TOTP login that posts the user id, password and TOTP to `kite.zerodha.com/api/login` and `/api/twofa`. **Decided (Q2): dropped.** Quorum never stores the broker password or TOTP secret.
 - **FR-AUTH-5** [I] The web app shall have its own user authentication (at least single-user login with 2FA) that is separate from the broker session. The desktop app has none, because the OS login is the boundary.
 - **FR-AUTH-6** [C] On startup the system shall also pull today's broker positions, so trades made outside the app appear in the Trade Book. It then re-syncs every 60 s during market hours (`_brokerSyncTimer`).
 
@@ -441,7 +442,7 @@ Integrity gaps to fix in the design: there is no rowversion on `TradingCorpus` (
 - NFR-REL-1 The engine survives WebSocket drops with reconnect and resubscribe, and shows a degraded-data state. No crashes from tick-thread races (single-writer or actor model for session state).
 - NFR-REL-2 Every persisted write is atomic. Financial ledger operations are transactional with optimistic concurrency.
 - NFR-REL-3 Mid-session restart restores positions, reversal-watch state, accumulators and EMA seeds (audit #29), or clearly marks the session "cold".
-- NFR-REL-4 Availability during 09:00–15:45 IST on trading days ≥99.5%. Outside hours, best effort.
+- NFR-REL-4 Phase 1 (local Docker): best effort; the health page records gaps (sleep, restarts, feed loss). Phase 2 (cloud): availability during 09:00–15:45 IST on trading days ≥99.5%. Outside hours, best effort in both phases.
 - NFR-REL-5 Daily backups of the DB and time-series store. Restore tested.
 
 **Security**
@@ -491,20 +492,40 @@ These are my recommendations. Nothing in the source repo mandates them.
 - **Storage**: PostgreSQL (relational) + TimescaleDB or a columnar store for candles, ticks and factor time series; object storage for exports and prompt logs. SQL Server is fine if the owner prefers it; there is no strong reason to stay on it.
 - **Charting**: a financial charting library that supports custom overlays and markers (e.g. TradingView Lightweight Charts, or a commercial alternative). Check licence terms.
 - **Realtime**: SignalR or WebSockets to the browser with throttled diffs.
-- **Deployment**: containers. A VPS in India (Mumbai region) with a **static egress IP** for Kite orders. Optional local Docker for development, consistent with the existing Docker plan.
+- **Deployment**: containers (Docker Compose). **Phase 1 (owner decision 2026-12-11): Docker Desktop on the owner's machine**, with live market data and a mock broker for orders, because a home IP can't be whitelisted for Kite API orders. **Phase 2:** cloud host (Azure or another provider) with a static egress IP, which turns on live API orders. See `docs/architecture.md` §0 and §13.
 - **Testing**: unit (pure engines), parity (live vs backtest on fixtures), replay determinism, contract tests for integrations, E2E for order flows against a broker sandbox or mock. **[GAP]** Kite has no paper-trading sandbox, so a broker mock is mandatory.
 
 ---
 
 ## 11. Epics (BMAD)
 
-Sequenced so each epic leaves a deployable increment. The stories are a starting backlog for the PM/SM to refine. Each story's acceptance criteria should reference the FR ids above.
+Sequenced so each epic leaves a deployable increment. Each story's acceptance criteria should reference the FR ids above. Epics 0–3 have full stories with acceptance criteria in `docs/prd/epic-*.md`. The other epics list their stories here; the SM writes their ACs one epic ahead of development.
+
+### 11.0 Owner tasks (only the owner can do these)
+
+| # | Task | Needed by |
+|---|---|---|
+| O1 | Rotate every credential leaked in the legacy repo's `.env.example` (Kite API secret, Zerodha password, Anthropic key, Telegram bot token) | Now |
+| O2 | In the Kite developer console: confirm the app, and register the redirect URL `https://localhost/api/v1/broker/callback` (verify in Story 0.1 that Kite accepts it) | Story 0.1 |
+| O3 | Create or reuse the Telegram bot and chat id; create a new Anthropic API key for Quorum | Epic 9 / Epic 10 |
+| O4 | Install Docker Desktop (WSL2); set it to start at login; turn off sleep 08:30–15:45 on trading days | Story 1.1 |
+| O5 | Approve the first live API order (phase 2 only, after a static IP exists) | Story 8.8 |
+
+### 11.1 MVP definition
+
+- **MVP (Quorum Desk v1, phase 1 local):** Epics **0–9 and 11**. Live data, composite, analytics, chart, structure, gated signals, paper orders (mock broker), risk controls, alerts, journal and history.
+- **v1.1:** Epics **10** (pre-market + AI), **12** (backtest lab), **13** (bulk legacy data migration).
+- **Track 2 (Quorum Ledger):** Epics **14–16**. Can start after Epic 1.
+- **Post-v1:** Epic **17** (research strategies as plug-ins). Phase-2 cloud move + live orders (Story 8.8) whenever the owner chooses.
+
+**Epic 0 — Spike: de-risk the broker integration (1–2 days).** Kite .NET SDK on .NET 10, OAuth redirect to localhost, WebSocket instrument cap and tick shape. Output: a spike report and a go/no-go on the SDK.
+- 0.1 Kite SDK + OAuth + REST smoke on .NET 10 · 0.2 WebSocket cap and tick-rate measurement.
 
 **Epic 1 — Foundation, auth and broker connectivity.** Monorepo, CI with secret scanning, app login with 2FA, Kite OAuth connect and daily re-login UX (FR-AUTH-1..3,5), instrument sync, health page skeleton, IST clock abstraction (NFR-DET-1), settings store.
 - 1.1 Project scaffold + CI/CD + secret manager · 1.2 App user auth + 2FA · 1.3 Kite OAuth connect / token store / expiry handling · 1.4 Instrument dump sync + token resolver (FR-MD-2) · 1.5 Market calendar (hours, holidays, per-index expiries) (FR-MD-8) · 1.6 Health page v1.
 
 **Epic 2 — Market data engine.** Streaming worker, subscriptions (index, future, options chain, VIX, sectors), candle builder 1m/5m/15m/1H/D, session state with day reset and warm-up registry, history seeding, tick persistence, reconnect.
-- 2.1 Tick ingest + reconnect · 2.2 Options chain window + rolling + extra tokens · 2.3 Candle builder + MTF aggregation · 2.4 Session lifecycle (reset, warm-up, seed-before-emit) · 2.5 Time-series persistence + replay source (same interface as live) · 2.6 ALL mode.
+- 2.1 Tick ingest + reconnect · 2.2 Options chain window + rolling + extra tokens · 2.3 Candle builder + MTF aggregation · 2.4 Session lifecycle (reset, warm-up, seed-before-emit) · 2.5 Time-series persistence + replay source (same interface as live) · 2.6 ALL mode · **2.7 Recorded-day importer (moved from 13.2): validate and import a curated set of legacy fixture days into Parquet for replay and parity tests.**
 
 **Epic 3 — Composite engine and options analytics.** FR-TE-1..10, FR-OA-1..15, regime with hysteresis, recommendation text. Parity tests against today's fixtures.
 - 3.1 Factor calculators (8) with explicit weights · 3.2 Composite + EMA + labels · 3.3 Confidence calculator (fixed agreement axis) · 3.4 OI/PCR/max pain/walls/divergence · 3.5 GEX + gamma risk + Greeks · 3.6 IV rank, expected move, pin risk, RS, correlation · 3.7 Regime classifier + hysteresis.
@@ -518,11 +539,11 @@ Sequenced so each epic leaves a deployable increment. The stories are a starting
 **Epic 6 — Price action and structure.** FR-PA (core subset), FR-MTF-1..4, voting panel.
 - 6.1 PA primitives library (levels, indicators, patterns) · 6.2 Brooks / Coulling / Natenberg / Connors voters · 6.3 Swing / structure / MTF cascade (enforced) · 6.4 HTF targets + liquidity stops · 6.5 PA display panels.
 
-**Epic 7 — Signal engine with central gate.** FR-SIG-1..14, 16..20.
+**Epic 7 — Signal engine with central gate.** FR-SIG-1..14, 16..20. Depends on Epic 9.1 (notification service) for reversal-watch and signal alerts; build 9.1 before 7.7, or stub it.
 - 7.1 Signal model + store + ledger · 7.2 Central emission gate (MTF, reversal block, cooldown, time rules, warm-up, dedup) with suppression log · 7.3 Validation gate PASS/FAIL/ABSTAIN (shared lib) · 7.4 Rules signals + direction state machine · 7.5 PA and non-directional signals + NO_TRADE · 7.6 Exit manager (precision exits, invalidation, trailing) · 7.7 Outcome resolution + feedback loop · 7.8 Strategy plug-in contract + shadow mode.
 
 **Epic 8 — Orders, positions and risk.** FR-ORD-1..11.
-- 8.1 Broker mock + order service (market, DAY, NFO) with fill reconciliation · 8.2 Order ticket + confirmation UX · 8.3 Pre-trade guards (time, kill switch, VIX, risk cap) · 8.4 Trade book + broker sync · 8.5 Auto exits (SL, target, trail, MIS 15:15, close-all) · 8.6 Multi-leg strategies with leg-failure handling · 8.7 Risk panel + kill-switch reset audit · 8.8 Compliance: static IP, algo tagging (if required).
+- 8.1 Broker mock + order service (market, DAY, NFO) with fill reconciliation · 8.2 Order ticket + confirmation UX · 8.3 Pre-trade guards (time, kill switch, VIX, risk cap) · 8.4 Trade book + broker sync · 8.5 Auto exits (SL, target, trail, MIS 15:15, close-all) · 8.6 Multi-leg strategies with leg-failure handling · 8.7 Risk panel + kill-switch reset audit · 8.8 **Phase 2 only:** live Kite orders from the static IP, algo tagging if required, first live order approved by the owner (O5). Until then, orders use `MockBroker`.
 
 **Epic 9 — Alerts and reports.** FR-AL-1..5, EOD daily summary, PA/pivot snapshot.
 - 9.1 Notification service (Telegram, web push, in-app) with retries · 9.2 Alert rules (min confidence, cooldown, entry-only) · 9.3 Scheduled reports (5-min snapshot, EOD summary).
@@ -537,7 +558,7 @@ Sequenced so each epic leaves a deployable increment. The stories are a starting
 - 12.1 Historical fetch + corpus integrity check (gaps, folder typos) · 12.2 Replay runner on the live engine with injected clock · 12.3 Premium-plane P&L + friction model · 12.4 Results UI (cards, equity curve, trades) + export · 12.5 Variants (ticks, edge filter, VPA).
 
 **Epic 13 — Data migration.** FR-DATA-6.
-- 13.1 SQL Server → new DB import · 13.2 HistoricalFixtures import (validated, deduped) · 13.3 File stores (prefs, schedules, outcomes, ledgers) import.
+- 13.1 SQL Server → new DB import · 13.2 Bulk HistoricalFixtures import (validated, deduped; extends the curated importer from 2.7) · 13.3 File stores (prefs, schedules, outcomes, ledgers) import.
 
 **Epic 14 — Equity platform and walls** (separate track; can run in parallel after Epic 1). FR-WALL-1..8, ASM, event calendar, corpus and ledger with transactions.
 - 14.1 Equity schema + wall enforcer + audit · 14.2 ASM fetch job + banner · 14.3 Ledger transfers (24-h cool-off, transactional) · 14.4 Mode-switch speed bump.
@@ -585,7 +606,7 @@ The owner accepted the recommendation column for Q1–Q11 as decisions. Q12 is d
 | Q5 | Which detectors are v1? | Budget | Composite + options analytics + 4 voters + MTF + rules/PA/non-directional signals; everything else shadow plug-ins later |
 | Q6 | Engine language? | Reuse vs rewrite | .NET engine (port the pure services + tests), TS web front end |
 | Q7 | Licensed replacements for NSE FII/DII, Screener.in and Yahoo? | Cloud IP blocking, ToS | Budget a data vendor, or accept degraded/manual input |
-| Q8 | Hosting location and static IP? | Kite order compliance, latency | Mumbai-region VPS with static IP |
+| Q8 | Hosting location and static IP? | Kite order compliance, latency | **Decided:** local Docker now (mock orders); cloud (Azure or other) with a static IP later for live orders |
 | Q9 | Lot sizes and expiry weekdays? | Hard-coded qty 50 is wrong for some contracts | Always from instruments + calendar |
 | Q10 | Fate of the existing Docker/Avalonia migration plan (`docs/docker-migration.md`, `claude/docker-migration` branch, separate `OptionsTrendDeskDocker` remote)? | Two parallel rewrites would compete | Fold its Sprint 1 (audit fixes) and Sprint 2 (headless engine) into Epics 1–3; drop the Avalonia sprint in favour of web |
 | Q11 | AI Auto mode cadence and monthly budget? | About 750 calls/session at 30 s | Trigger on state change, with a cap |

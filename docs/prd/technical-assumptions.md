@@ -1,0 +1,11 @@
+# 10. Technical assumptions (recommendations, for the Architect to challenge)
+These are my recommendations. Nothing in the source repo mandates them.
+
+- **Repository**: monorepo (engine, API, web, shared contracts).
+- **Service architecture**: a **long-running engine worker** (the stateful market session: ticks, candles, factors, signals) separate from a stateless **API/web tier**, connected by a message bus or streaming channel. One engine instance per broker account. Background **job runner** for scans, schedules, ASM, EOD reports and backtests.
+- **Language**: there is a real case for keeping **.NET (ASP.NET Core + SignalR)** for the engine, on **.NET 10 LTS**. .NET 8 reached end of support on 10 Nov 2026; see `docs/architecture.md` §0. It lets you port the pure-function services and the xUnit fixtures directly, and the repo's own Docker plan (`docs/docker-migration.md`) already extracts a headless .NET engine. The alternative (Node or Python engine) means rewriting about 60k lines of tested logic. Recommendation: .NET 10 engine plus a TypeScript / React front end. Python is only for offline research notebooks.
+- **Storage**: PostgreSQL (relational) + TimescaleDB or a columnar store for candles, ticks and factor time series; object storage for exports and prompt logs. SQL Server is fine if the owner prefers it; there is no strong reason to stay on it.
+- **Charting**: a financial charting library that supports custom overlays and markers (e.g. TradingView Lightweight Charts, or a commercial alternative). Check licence terms.
+- **Realtime**: SignalR or WebSockets to the browser with throttled diffs.
+- **Deployment**: containers (Docker Compose). **Phase 1 (owner decision 2026-12-11): Docker Desktop on the owner's machine**, with live market data and a mock broker for orders, because a home IP can't be whitelisted for Kite API orders. **Phase 2:** cloud host (Azure or another provider) with a static egress IP, which turns on live API orders. See `docs/architecture.md` §0 and §13.
+- **Testing**: unit (pure engines), parity (live vs backtest on fixtures), replay determinism, contract tests for integrations, E2E for order flows against a broker sandbox or mock. **[GAP]** Kite has no paper-trading sandbox, so a broker mock is mandatory.

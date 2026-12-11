@@ -1,0 +1,4 @@
+# 14. Next steps
+**UX Expert prompt:** "Using `docs/prd.md` §5.10–5.22 and §9, design the information architecture and key screens for Quorum (the OptionsTrendDesk web rebuild). Start with the cockpit decision strip and the order-confirmation flow. Keep the Equity walls' deliberate friction. Produce a front-end spec."
+
+**Architect prompt:** "Using `docs/prd.md` (especially §0, §8 NFR-DET/REL/SEC, §10 and §12), design the Quorum web architecture with a stateful .NET engine worker, a clock-injected and replayable session model, a single gated signal-emission service, a broker abstraction with a mock, and a strategy plug-in contract. Address SEBI/Kite static-IP order placement and data-source licensing.. Q6, Q8 and Q10 are decided in §13: a .NET engine, a Mumbai-region VPS with a static IP, and the Docker plan folded into Epics 1–3."

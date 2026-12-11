@@ -1,0 +1,8 @@
+# 13. Deployment
+- **CI:** on PR: build, test (unit + architecture + integration), web lint/test, gitleaks, and a Playwright smoke test against the mock broker. On main: build images → GHCR.
+- **CD:** manual `deploy` workflow (or `bootstrap.sh` over SSH) pulls the images, runs `docker compose up -d app` any time, and **`engine` only outside 09:00–15:45 IST on trading days**. The script refuses an engine restart inside market hours unless `--force`.
+- **Containers:** `caddy`, `app`, `engine`, `backtest-worker` (CPU-limited), `postgres`, `otel/grafana` (or `seq`).
+- **Network:** the engine's egress must use the VPS's static IP (no NAT gateways or proxies that change the source IP). Document the IP in the runbook. Once-a-week whitelist change rule → migrations are planned.
+- **Phase 1 runbook (local Docker):** `docker compose -f deploy/docker-compose.yml up -d` on Docker Desktop. Set Docker Desktop to start at login, and stop Windows from sleeping during 08:30–15:45 IST on trading days (a sleeping machine silently stops the engine). Engine `Broker__Mode=Mock` for orders; market data is live from Kite. The health page warns when the machine resumed from sleep mid-session.
+- **Phase 2 move:** the same images and Compose file; switch Postgres to a managed instance if wanted; register the cloud static IP in the Kite developer console (remember the once-a-week change limit); flip `Broker__Mode=Kite`.
+- **Environments:** `dev` (local, mock broker), `local-prod` (phase 1, Docker Desktop, mock orders), `prod` (phase 2, cloud). A staging VPS is optional, but it can't place orders without its own whitelisted IP, so it is mock-only.
