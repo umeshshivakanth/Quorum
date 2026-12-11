@@ -22,7 +22,7 @@ Sequenced so each epic leaves a deployable increment. Each story's acceptance cr
 - 0.1 Kite SDK + OAuth + REST smoke on .NET 10 · 0.2 WebSocket cap and tick-rate measurement.
 
 **Epic 1 — Foundation, auth and broker connectivity.** Monorepo, CI with secret scanning, app login with 2FA, Kite OAuth connect and daily re-login UX (FR-AUTH-1..3,5), instrument sync, health page skeleton, IST clock abstraction (NFR-DET-1), settings store.
-- 1.1 Monorepo scaffold, CI and local Docker stack · 1.2 Clock, calendar and IST time handling · 1.3 App user authentication with 2FA · 1.4 Daily Kite connect and token store · 1.5 Instrument catalogue sync · 1.6 Settings store and health page v1.
+- 1.1 Monorepo scaffold, CI and local Docker stack · 1.2 Clock, calendar and IST time handling · 1.3 App user authentication with 2FA · 1.4 Daily Kite connect and token store · 1.5 Instrument catalogue sync · 1.6 Settings store and health page v1 · 1.7 Notification service (Telegram, web push, in-app) with retries (moved from 9.1).
 
 **Epic 2 — Market data engine.** Streaming worker, subscriptions (index, future, options chain, VIX, sectors), candle builder 1m/5m/15m/1H/D, session state with day reset and warm-up registry, history seeding, tick persistence, reconnect.
 - 2.1 Tick ingest + reconnect · 2.2 Options chain window + rolling + extra tokens · 2.3 Candle builder + MTF aggregation · 2.4 Session lifecycle (reset, warm-up, seed-before-emit) · 2.5 Time-series persistence + replay source (same interface as live) · 2.6 ALL mode · **2.7 Recorded-day importer (moved from 13.2): validate and import a curated set of legacy fixture days into Parquet for replay and parity tests.**
@@ -39,14 +39,14 @@ Sequenced so each epic leaves a deployable increment. Each story's acceptance cr
 **Epic 6 — Price action and structure.** FR-PA (core subset), FR-MTF-1..4, voting panel.
 - 6.1 PA primitives library (levels, indicators, patterns) · 6.2 Brooks / Coulling / Natenberg / Connors voters · 6.3 Swing / structure / MTF cascade (enforced) · 6.4 HTF targets + liquidity stops · 6.5 PA display panels.
 
-**Epic 7 — Signal engine with central gate.** FR-SIG-1..14, 16..20. Depends on Epic 9.1 (notification service) for reversal-watch and signal alerts; build 9.1 before 7.7, or stub it.
+**Epic 7 — Signal engine with central gate.** FR-SIG-1..14, 16..20. Depends on Story 1.7 (notification service) for reversal-watch and signal alerts; 1.7 is built before 7.7.
 - 7.1 Signal model + store + ledger · 7.2 Central emission gate (MTF, reversal block, cooldown, time rules, warm-up, dedup) with suppression log · 7.3 Validation gate PASS/FAIL/ABSTAIN (shared lib) · 7.4 Rules signals + direction state machine · 7.5 PA and non-directional signals + NO_TRADE · 7.6 Exit manager (precision exits, invalidation, trailing) · 7.7 Outcome resolution + feedback loop · 7.8 Strategy plug-in contract + shadow mode.
 
 **Epic 8 — Orders, positions and risk.** FR-ORD-1..11.
 - 8.1 Broker mock + order service (market, DAY, NFO) with fill reconciliation · 8.2 Order ticket + confirmation UX · 8.3 Pre-trade guards (time, kill switch, VIX, risk cap) · 8.4 Trade book + broker sync · 8.5 Auto exits (SL, target, trail, MIS 15:15, close-all) · 8.6 Multi-leg strategies with leg-failure handling · 8.7 Risk panel + kill-switch reset audit · 8.8 **Phase 2 only:** live Kite orders from the static IP, algo tagging if required, first live order approved by the owner (O5). Until then, orders use `MockBroker`.
 
-**Epic 9 — Alerts and reports.** FR-AL-1..5, EOD daily summary, PA/pivot snapshot.
-- 9.1 Notification service (Telegram, web push, in-app) with retries · 9.2 Alert rules (min confidence, cooldown, entry-only) · 9.3 Scheduled reports (5-min snapshot, EOD summary).
+**Epic 9 — Alerts and reports.** FR-AL-1..5, EOD daily summary, PA/pivot snapshot. Delivered through the notification service, Story 1.7 (moved from 9.1).
+- 9.2 Alert rules (min confidence, cooldown, entry-only) · 9.3 Scheduled reports (5-min snapshot, EOD summary).
 
 **Epic 10 — Pre-market and AI advisor.** FR-PM-1..6, FR-AI-1..5.
 - 10.1 Global cues + FII/DII sources (with fallbacks) · 10.2 Pre-market scorer + risk overrides + conflicts · 10.3 Morning brief (LLM) + playbook UI · 10.4 Shadow accuracy tracker · 10.5 AI advisor (manual + rate-limited auto) + prompt versioning + logs + accuracy.

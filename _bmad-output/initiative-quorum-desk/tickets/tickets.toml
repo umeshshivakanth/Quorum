@@ -84,7 +84,7 @@ slug = "epic-10-premarket-ai"
 title = "Pre-market and AI advisor"
 description = "FR-PM-1..6, FR-AI-1..5."
 covers = []
-after = [{ epic = 4, needs = "Epic 4 complete: the cockpit that hosts the playbook" }, { epic = 9, needs = "Epic 9 complete: notification delivery for the morning brief" }]
+after = [{ epic = 4, needs = "Epic 4 complete: the cockpit that hosts the playbook" }]
 
 [[epic]]
 id = 11
