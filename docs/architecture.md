@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Version | 0.1 (draft for owner review) |
+| Version | 0.2 (hosting: local Docker first, cloud later) |
 | Date | 2026-12-11 |
 | Inputs | `docs/prd.md` v0.2 (decisions in §13 accepted by the owner) |
 | Author | Claude (BMAD Architect role) |
@@ -15,7 +15,7 @@ Read these first. Each one challenges something in the PRD or in the legacy app.
 1. **.NET 10, not .NET 8.** The PRD says ".NET 8 engine". .NET 8 and .NET 9 reached end of support on **10 November 2026** ([.NET blog](https://devblogs.microsoft.com/dotnet/dotnet-8-9-end-of-support/), [support policy](https://dotnet.microsoft.com/platform/support/policy/dotnet-core)), so the legacy desktop app is already on an unpatched runtime. Quorum targets **.NET 10 LTS**. PRD §10 is updated to match.
 2. **Two processes, not microservices.** For a single-user, self-hosted product, microservices would be pure overhead. But one process is also wrong: deploying a UI fix must not restart the stateful market session mid-day. So the split is: an **Engine** process (stateful, restarts only outside market hours) and an **App** process (API, web, jobs, Ledger; restart any time). They talk over gRPC on localhost or the Docker network. This reuses the gRPC idea from the legacy `docs/docker-migration.md`.
 3. **The single-writer session actor is the main fix for the audit's thread-safety findings.** All mutable market state for one index is owned by one actor that processes one event at a time: tick, timer cycle, command. No locks, no tick-thread races. Live and replay feed the **same** actor, through a clock and feed that can be swapped.
-4. **Static IP is a hard deployment constraint.** Zerodha requires a whitelisted static IP for API **order placement** since 1 April 2026 (1 primary + 1 optional secondary IP; the whitelist can change only **once per calendar week**). Market data and read APIs work from any IP ([Zerodha support](https://support.zerodha.com/category/trading-and-markets/general-kite/kite-api/articles/static-ip)). So:
+4. **Static IP is a hard constraint for live orders, which affects the local-Docker phase.** The owner chose to host on local Docker first and pick a cloud provider later. That is fine for everything **except live order placement**: a home broadband IP is usually dynamic, so it can't be whitelisted reliably. While on local Docker, Quorum runs with `MockBroker` for orders (paper mode), and real orders are placed by hand in Kite. Live API orders are switched on only once the stack runs somewhere with a static IP: a cloud host, or a static-IP add-on from the home ISP. **Original note:** Zerodha requires a whitelisted static IP for API **order placement** since 1 April 2026 (1 primary + 1 optional secondary IP; the whitelist can change only **once per calendar week**). Market data and read APIs work from any IP ([Zerodha support](https://support.zerodha.com/category/trading-and-markets/general-kite/kite-api/articles/static-ip)). So:
    - Only the Engine sends orders, and it must egress through the whitelisted IP.
    - A local development machine without that IP must run against `MockBroker` for orders.
    - Migrating to a new VPS must be planned around the once-a-week rule.
@@ -34,6 +34,7 @@ This document defines Quorum's full architecture: the engine, backend, frontend,
 | Date | Version | Description | Author |
 |---|---|---|---|
 | 2026-12-11 | 0.1 | Initial architecture | Claude |
+| 2026-12-11 | 0.2 | Owner decision: host on local Docker now; cloud provider (Azure or other) later | Claude |
 
 ---
 
@@ -41,7 +42,7 @@ This document defines Quorum's full architecture: the engine, backend, frontend,
 
 ### 2.1 Technical summary
 
-Quorum is a **modular monolith split into two deployable processes**, running in Docker Compose on one Mumbai-region VPS with a static IP:
+Quorum is a **modular monolith split into two deployable processes**, running in Docker Compose. **Phase 1 (decided):** Docker Desktop on the owner's machine. **Phase 2:** the same Compose stack on a cloud host (Azure or another provider), with a static IP:
 
 - **Quorum.Engine** is a .NET 10 worker that owns the Kite WebSocket feed and runs one **session actor per index**. Each actor builds candles, computes the composite and options analytics, runs detectors and strategy plug-ins, passes every candidate signal through a **single emission gate**, manages automatic exits and places orders through a broker abstraction. It publishes state snapshots and events over gRPC server streaming.
 - **Quorum.App** is an ASP.NET Core 10 host. It serves the React SPA and the REST API, relays engine streams to browsers over **SignalR**, runs scheduled jobs (Quartz.NET) and hosts the **Ledger** (equity) domain.
@@ -58,12 +59,13 @@ This meets the PRD goals:
 
 | Choice | Decision |
 |---|---|
-| Host | One Linux VPS in Mumbai with a **reserved/elastic static IPv4**. Recommended: AWS EC2 `ap-south-1` with an Elastic IP (`t4g.large`/`m7g.large` class, 8 GB RAM), or DigitalOcean BLR1 with a Reserved IP. [Owner to pick; cost about ₹3–6k/month] |
+| Host, phase 1 (now) | **Docker Desktop on the owner's Windows machine** (WSL2 backend). Access via `https://localhost` (Caddy internal CA). No provider or domain needed |
+| Host, phase 2 (later) | Provider-neutral: any India-region host with a **static public IPv4** for egress. Azure option: Central India region, a Linux VM (or Azure Container Apps with a NAT Gateway + static public IP), Azure Database for PostgreSQL Flexible Server, Blob Storage, Key Vault. Not chosen yet |
 | Orchestration | Docker Compose (no Kubernetes) |
 | Reverse proxy and TLS | Caddy (automatic HTTPS) |
-| Object storage | Cloudflare R2 or AWS S3 (Mumbai); MinIO locally |
-| DNS | Owner's domain; app at `app.<domain>` |
-| Backups | Nightly `pg_dump` plus WAL archiving to object storage (pgBackRest); restore drill monthly |
+| Object storage | Phase 1: MinIO container (S3 API). Phase 2: Azure Blob (via an S3-compatible adapter or the Azure SDK behind `IObjectStore`) or S3/R2 |
+| DNS | Phase 1: none (`localhost`). Phase 2: owner's domain |
+| Backups | Phase 1: nightly `pg_dump` to a host folder that the owner's cloud drive syncs. Phase 2: managed DB backups or pgBackRest to object storage |
 
 ### 2.3 Repository structure
 
@@ -483,7 +485,9 @@ Boundary rules (enforced by architecture tests): `Engine.Core` references nothin
 - **CD:** manual `deploy` workflow (or `bootstrap.sh` over SSH) pulls the images, runs `docker compose up -d app` any time, and **`engine` only outside 09:00–15:45 IST on trading days**. The script refuses an engine restart inside market hours unless `--force`.
 - **Containers:** `caddy`, `app`, `engine`, `backtest-worker` (CPU-limited), `postgres`, `otel/grafana` (or `seq`).
 - **Network:** the engine's egress must use the VPS's static IP (no NAT gateways or proxies that change the source IP). Document the IP in the runbook. Once-a-week whitelist change rule → migrations are planned.
-- **Environments:** `dev` (local, mock broker), `prod` (VPS). A staging VPS is optional, but it can't place orders without its own whitelisted IP, so it is mock-only.
+- **Phase 1 runbook (local Docker):** `docker compose -f deploy/docker-compose.yml up -d` on Docker Desktop. Set Docker Desktop to start at login, and stop Windows from sleeping during 08:30–15:45 IST on trading days (a sleeping machine silently stops the engine). Engine `Broker__Mode=Mock` for orders; market data is live from Kite. The health page warns when the machine resumed from sleep mid-session.
+- **Phase 2 move:** the same images and Compose file; switch Postgres to a managed instance if wanted; register the cloud static IP in the Kite developer console (remember the once-a-week change limit); flip `Broker__Mode=Kite`.
+- **Environments:** `dev` (local, mock broker), `local-prod` (phase 1, Docker Desktop, mock orders), `prod` (phase 2, cloud). A staging VPS is optional, but it can't place orders without its own whitelisted IP, so it is mock-only.
 
 ---
 
@@ -576,7 +580,7 @@ Metrics: tick lag, cycle duration, emissions/suppressions by reason, gate ABSTAI
 | Single VPS = single point of failure | Missed session | Daily backup; a documented 30-min rebuild runbook; the broker's own app is the manual fallback for exits |
 | Parity with legacy is impossible where legacy is wrong | Confusing test results | Parity is measured against **recorded Quorum days**. Legacy parity is used only on audited-correct components |
 
-**Owner inputs needed before Epic 1 story 1.1:** VPS provider choice, domain name, and where the TradingView attribution goes (footer is fine).
+**Owner inputs:** none blocking. The cloud provider and domain are deferred to phase 2 (owner decision 2026-12-11). Live API orders stay off until then.
 
 ---
 
@@ -584,5 +588,5 @@ Metrics: tick lag, cycle duration, emissions/suppressions by reason, gate ABSTAI
 
 1. Owner reviews this document. Then the PO runs the BMAD master checklist across `prd.md` + `architecture.md`.
 2. Shard both documents (`docs/prd/`, `docs/architecture/`) for the SM agent.
-3. **Spike story 0.1 (before Epic 1):** Kite SDK on .NET 10; WebSocket instrument cap; order placement from the static IP using a 1-lot far-OTM limit order that is cancelled immediately (owner-approved). This validates the riskiest assumptions in one or two days.
+3. **Spike story 0.1 (before Epic 1):** Kite SDK on .NET 10; WebSocket instrument cap; order placement is **deferred to phase 2** (no static IP locally); the spike covers the SDK and the WebSocket cap only. This validates the riskiest assumptions in one or two days.
 4. UX Expert produces `docs/front-end-spec.md` from PRD §9 and this document's §10.
