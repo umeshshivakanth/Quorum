@@ -16,3 +16,6 @@ dist/
 HistoricalFixtures/
 data/
 *.parquet
+
+# agent skills: .agents/skills is canonical; .claude/skills holds local links to it
+.claude/skills/
