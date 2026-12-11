@@ -1,15 +1,15 @@
 ---
 tracker_id: "KAN-57"
 remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-57"
-id: 7
+id: 9
 type: story
 title: "Markers (trades, signals)"
-parent: "epic-5-chart-workspace"
+parent: epic-8-orders-risk
 covers: []
 okrs: []
 invariants: []
 context: []
-after: []
+after: [4, "7.1"]
 refined: false
 tracker_status: backlog
 hitl: false
@@ -28,5 +28,5 @@ Verify: To be written when Sofia refines this story.
 
 ## References
 
-- parent — _bmad-output/initiative-quorum-desk/tickets/epic-5-chart-workspace/epic-5-chart-workspace.md
+- parent — _bmad-output/initiative-quorum-desk/tickets/epic-8-orders-risk/epic-8-orders-risk.md
 - prd — docs/prd/epic-list.md

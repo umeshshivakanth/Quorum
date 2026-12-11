@@ -60,3 +60,13 @@ hitl = false
 risk = "medium"
 refine = true
 
+[[entry]]
+id = 6
+type = "story"
+title = "SQL Server to Ledger tables import"
+description = "Import the legacy SQL Server equity data into the Quorum Ledger tables (SIP-Worthy and Trade Setups). Split out of 13.1, which imports the Desk tables only, so v1.1 does not wait on the Ledger track."
+verify = "To be written when Sofia refines this story."
+after = [5, "epic-15-sip-worthy"]
+hitl = false
+risk = "medium"
+refine = true

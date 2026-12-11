@@ -60,3 +60,14 @@ hitl = false
 risk = "medium"
 refine = true
 
+[[entry]]
+id = 6
+type = "story"
+title = "MTF strip + structure overlays (swings, trendlines, liquidity pools)"
+description = "MTF strip + structure overlays (swings, trendlines, liquidity pools)."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = [3]
+hitl = false
+risk = "medium"
+refine = true

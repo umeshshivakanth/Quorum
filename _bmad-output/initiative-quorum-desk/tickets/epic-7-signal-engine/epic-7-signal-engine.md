@@ -18,7 +18,7 @@ risk: high
 
 ## Description
 
-FR-SIG-1..14, 16..20. Depends on Story 1.7 (notification service) for reversal-watch and signal alerts; 1.7 is built before 7.7.
+FR-SIG-1..20. Depends on Story 1.7 (notification service) for reversal-watch and signal alerts; 1.7 is built before 7.7.
 
 Release: **MVP (Quorum Desk v1, phase 1 local)**. PRD epic number: **7**.
 
@@ -34,6 +34,7 @@ Release: **MVP (Quorum Desk v1, phase 1 local)**. PRD epic number: **7**.
 | **S6** | 7.6 Exit manager (precision exits, invalidation, trailing) |
 | **S7** | 7.7 Outcome resolution + feedback loop |
 | **S8** | 7.8 Strategy plug-in contract + shadow mode |
+| **S9** | 7.9 Reversal Watch: banner, 30-minute contrarian block, alert (built after 7.1, before 7.2) |
 
 ## References
 
@@ -46,3 +47,4 @@ Release: **MVP (Quorum Desk v1, phase 1 local)**. PRD epic number: **7**.
 - Decision (2026-12-11): build the notification service before Story 7.7; no stub. The service moved from Epic 9 (was 9.1) to Epic 1 as Story 1.7, so it is done before Epic 7 starts.
 - Decision (2026-12-11): waits on Epic 3 (composite and confidence); declared after tree validation.
 - Decision (2026-12-11): waits on Epic 6 (MTF cascade (6.3) and PA primitives (6.1)); declared after tree validation.
+- Decision (2026-12-11): FR-SIG-15 Reversal Watch is in MVP as Story 7.9 (banner, 30-minute contrarian block, alert). The live ReversalEntry trade stays a shadow plug-in in Epic 17. 7.9 builds after 7.1 and before 7.2, whose reversal block consumes it.

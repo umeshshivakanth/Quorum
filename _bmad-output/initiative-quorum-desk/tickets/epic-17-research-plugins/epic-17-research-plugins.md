@@ -38,3 +38,4 @@ Release: **Post-v1**. PRD epic number: **17**.
 - Assumption: requirements stay as PRD FR ids and story acceptance criteria until Sofia refines this epic into EARS requirements (`refined: false`).
 - Decision (2026-12-11): waits on Epic 7 (plug-in contract and shadow mode (7.8)); declared after tree validation.
 - Decision (2026-12-11): waits on Epic 12 (backtest parity evidence); declared after tree validation.
+- Parked (2026-12-11): not sliced. Its stories rest on the plug-in contract (7.8) and on backtest parity evidence (Epic 12); slice once both are done.

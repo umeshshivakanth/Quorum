@@ -85,6 +85,18 @@ risk = "high"
 refine = true
 
 [[entry]]
+id = 9
+type = "story"
+title = "Markers (trades, signals)"
+description = "Markers (trades, signals)."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = [4, "7.1"]
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
 id = 8
 type = "story"
 title = "Live Kite orders from a static IP (phase 2 only)"
@@ -95,4 +107,3 @@ after = []
 hitl = true
 risk = "high"
 refine = true
-

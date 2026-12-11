@@ -51,8 +51,8 @@ refine = true
 [[entry]]
 id = 5
 type = "story"
-title = "Global cues + info strip"
-description = "Global cues + info strip."
+title = "Information strip"
+description = "Information strip from engine data. The global cues ticker moved to Story 10.1 (v1.1)."
 verify = "To be written when Sofia refines this story."
 covers = []
 after = []

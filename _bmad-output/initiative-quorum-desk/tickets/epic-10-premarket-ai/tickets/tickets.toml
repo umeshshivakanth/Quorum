@@ -3,8 +3,8 @@
 [[entry]]
 id = 1
 type = "story"
-title = "Global cues + FII/DII sources (with fallbacks)"
-description = "Global cues + FII/DII sources (with fallbacks)."
+title = "Global cues + FII/DII sources (with fallbacks) + cockpit ticker"
+description = "Global cues + FII/DII sources (with fallbacks), plus the cockpit global cues ticker moved from 4.5."
 verify = "To be written when Sofia refines this story."
 covers = []
 after = []

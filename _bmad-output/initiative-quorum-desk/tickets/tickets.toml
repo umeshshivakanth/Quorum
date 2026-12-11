@@ -58,7 +58,7 @@ after = [{ epic = 2, needs = "Epic 2 complete: candles and multi-timeframe aggre
 id = 7
 slug = "epic-7-signal-engine"
 title = "Signal engine with central gate"
-description = "FR-SIG-1..14, 16..20. Depends on Story 1.7 (notification service) for reversal-watch and signal alerts; 1.7 is built before 7.7."
+description = "FR-SIG-1..20. Depends on Story 1.7 (notification service) for reversal-watch and signal alerts; 1.7 is built before 7.7."
 covers = []
 after = [{ epic = 3, needs = "Epic 3 complete: composite and confidence" }, { epic = 6, needs = "Epic 6 complete: MTF cascade (6.3) and PA primitives (6.1)" }, { epic = 1, needs = "Story 1.7 (notification service) done before Story 7.7" }]
 
@@ -68,7 +68,7 @@ slug = "epic-8-orders-risk"
 title = "Orders, positions and risk"
 description = "FR-ORD-1..11."
 covers = []
-after = [{ epic = 1, needs = "Epic 1 complete: Kite connect and instrument catalogue" }, { epic = 2, needs = "Epic 2 complete: live prices and session lifecycle" }]
+after = [{ epic = 1, needs = "Epic 1 complete: Kite connect and instrument catalogue" }, { epic = 2, needs = "Epic 2 complete: live prices and session lifecycle" }, { epic = 7, needs = "Story 7.1 signal model before Story 8.9 (markers)" }]
 
 [[epic]]
 id = 9
@@ -108,7 +108,7 @@ slug = "epic-13-data-migration"
 title = "Data migration"
 description = "FR-DATA-6."
 covers = []
-after = [{ epic = 2, needs = "Epic 2 complete: the curated importer (2.7) that 13.2 extends" }]
+after = [{ epic = 2, needs = "Epic 2 complete: the curated importer (2.7) that 13.2 extends" }, { epic = 11, needs = "Epic 11 complete: journal and trade-history tables for the Desk import" }]
 
 [[epic]]
 id = 14
@@ -132,7 +132,7 @@ slug = "epic-16-trade-setups"
 title = "Trade Setups"
 description = "FR-TS-1..7."
 covers = []
-after = [{ epic = 14, needs = "Epic 14 complete: wall enforcer, ledger and corpus" }]
+after = [{ epic = 14, needs = "Epic 14 complete: wall enforcer, ledger and corpus" }, { epic = 15, needs = "Epic 15 complete: SIP-Worthy tables exist before Story 16.6" }]
 
 [[epic]]
 id = 17

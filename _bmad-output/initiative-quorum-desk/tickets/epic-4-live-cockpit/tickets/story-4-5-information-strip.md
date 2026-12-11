@@ -3,7 +3,7 @@ tracker_id: "KAN-48"
 remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-48"
 id: 5
 type: story
-title: "Global cues + info strip"
+title: "Information strip"
 parent: "epic-4-live-cockpit"
 covers: []
 okrs: []
@@ -16,11 +16,11 @@ hitl: false
 risk: medium
 ---
 
-# Global cues + info strip
+# Information strip
 
 ## Description
 
-Global cues + info strip. Scope from the PRD epic description: Dashboard widgets, realtime transport, staleness indicators, layout customisation, logs panel.
+Information strip: expiry, phase, trend, VWAP, max pain, PCR, gate x/y, IV rank, volume, regime, OI walls, divergence, sideways prediction, all from engine data. The global cues ticker moved to Story 10.1 (v1.1), with its data source.
 
 ## Requirements
 

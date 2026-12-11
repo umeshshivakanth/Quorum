@@ -20,7 +20,7 @@ risk: high
 
 ## Description
 
-Strategy plug-in contract + shadow mode. Scope from the PRD epic description: FR-SIG-1..14, 16..20. Depends on Story 1.7 (notification service) for reversal-watch and signal alerts; 1.7 is built before 7.7.
+Strategy plug-in contract + shadow mode. Scope from the PRD epic description: FR-SIG-1..20. Depends on Story 1.7 (notification service) for reversal-watch and signal alerts; 1.7 is built before 7.7.
 
 ## Requirements
 

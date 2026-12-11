@@ -3,7 +3,7 @@
 [[entry]]
 id = 1
 type = "story"
-title = "SQL Server → new DB import"
+title = "SQL Server → new DB import (Desk tables)"
 description = "SQL Server → new DB import."
 verify = "To be written when Sofia refines this story."
 covers = []
