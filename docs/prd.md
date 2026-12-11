@@ -4,7 +4,7 @@ _Web rebuild of OptionsTrendDesk. Product family: **Quorum Desk** (intraday inde
 
 | Field | Value |
 |---|---|
-| Version | 0.2 (owner decisions recorded; ready for BMAD Architect) |
+| Version | 0.3 (.NET 10 correction; architecture drafted in docs/architecture.md) |
 | Date | 2026-12-11 |
 | Author | Claude (from a read-only analysis of `D:\GitHub\OptionsTrendDesk`, `master` @ `623910a`) |
 | Source app | OptionsTrendDesk — WPF / .NET 8 Windows desktop app (`net8.0-windows10.0.26100.0`) |
@@ -72,6 +72,7 @@ Size [C]: about 60k lines of C# in the main project, about 8.2k lines of XAML in
 |---|---|---|---|
 | 2026-12-11 | 0.1 | Initial draft from code analysis | Claude |
 | 2026-12-11 | 0.2 | Owner accepted §13 recommendations; product named Quorum | Claude |
+| 2026-12-11 | 0.3 | Engine runtime corrected to .NET 10 LTS | Claude |
 
 ---
 
@@ -486,7 +487,7 @@ These are my recommendations. Nothing in the source repo mandates them.
 
 - **Repository**: monorepo (engine, API, web, shared contracts).
 - **Service architecture**: a **long-running engine worker** (the stateful market session: ticks, candles, factors, signals) separate from a stateless **API/web tier**, connected by a message bus or streaming channel. One engine instance per broker account. Background **job runner** for scans, schedules, ASM, EOD reports and backtests.
-- **Language**: there is a real case for keeping **.NET 8 (ASP.NET Core + SignalR)** for the engine. It lets you port the pure-function services and the xUnit fixtures directly, and the repo's own Docker plan (`docs/docker-migration.md`) already extracts a headless .NET engine. The alternative (Node or Python engine) means rewriting about 60k lines of tested logic. Recommendation: .NET engine plus a TypeScript / React (or Angular) front end. Python is only for offline research notebooks.
+- **Language**: there is a real case for keeping **.NET (ASP.NET Core + SignalR)** for the engine, on **.NET 10 LTS**. .NET 8 reached end of support on 10 Nov 2026; see `docs/architecture.md` §0. It lets you port the pure-function services and the xUnit fixtures directly, and the repo's own Docker plan (`docs/docker-migration.md`) already extracts a headless .NET engine. The alternative (Node or Python engine) means rewriting about 60k lines of tested logic. Recommendation: .NET 10 engine plus a TypeScript / React front end. Python is only for offline research notebooks.
 - **Storage**: PostgreSQL (relational) + TimescaleDB or a columnar store for candles, ticks and factor time series; object storage for exports and prompt logs. SQL Server is fine if the owner prefers it; there is no strong reason to stay on it.
 - **Charting**: a financial charting library that supports custom overlays and markers (e.g. TradingView Lightweight Charts, or a commercial alternative). Check licence terms.
 - **Realtime**: SignalR or WebSockets to the browser with throttled diffs.
