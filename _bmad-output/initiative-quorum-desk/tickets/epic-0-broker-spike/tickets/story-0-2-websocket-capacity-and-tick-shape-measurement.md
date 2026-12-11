@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-23"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-23"
 id: 2
 type: story
 title: "WebSocket capacity and tick-shape measurement"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: true
 risk: high
 ---

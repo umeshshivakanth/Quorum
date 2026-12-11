@@ -1,9 +1,9 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-78"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-78"
 id: 8
 type: story
-title: "Phase 2 only: live Kite orders from the static IP, algo tagging if required, first live order approved by the owner (O5). Until then, orders use `MockBroker`"
+title: "Live Kite orders from a static IP (phase 2 only)"
 parent: "epic-8-orders-risk"
 covers: []
 okrs: []
@@ -11,11 +11,12 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: true
 risk: high
 ---
 
-# Phase 2 only: live Kite orders from the static IP, algo tagging if required, first live order approved by the owner (O5). Until then, orders use `MockBroker`
+# Live Kite orders from a static IP (phase 2 only)
 
 ## Description
 

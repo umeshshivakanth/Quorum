@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-68"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-68"
 id: 6
 type: story
 title: "Exit manager (precision exits, invalidation, trailing)"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

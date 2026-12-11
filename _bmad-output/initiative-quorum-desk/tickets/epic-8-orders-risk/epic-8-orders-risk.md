@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-12"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-12"
 type: epic
 title: "Orders, positions and risk"
 parent: "initiative-quorum-desk"

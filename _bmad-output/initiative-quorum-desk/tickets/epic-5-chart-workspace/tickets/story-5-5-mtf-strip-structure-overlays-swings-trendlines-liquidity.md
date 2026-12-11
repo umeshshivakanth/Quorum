@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-55"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-55"
 id: 5
 type: story
 title: "MTF strip + structure overlays (swings, trendlines, liquidity pools)"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

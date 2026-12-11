@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-115"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-115"
 id: 2
 type: story
 title: "Scanner (5 setups + stage-1 rejects)"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

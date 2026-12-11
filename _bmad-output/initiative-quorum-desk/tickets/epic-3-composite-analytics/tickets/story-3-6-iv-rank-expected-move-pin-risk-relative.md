@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-42"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-42"
 id: 6
 type: story
 title: "IV rank, expected move, pin risk, relative strength and correlation"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

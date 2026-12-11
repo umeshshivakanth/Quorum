@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-35"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-35"
 id: 6
 type: story
 title: "ALL mode and index switching"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

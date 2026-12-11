@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-92"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-92"
 id: 2
 type: story
 title: "Replay runner on the live engine with injected clock"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

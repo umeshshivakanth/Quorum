@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-117"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-117"
 id: 4
 type: story
 title: "Open cards + stop-only-favourable + time-stop"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

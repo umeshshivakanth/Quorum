@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-76"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-76"
 id: 6
 type: story
 title: "Multi-leg strategies with leg-failure handling"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

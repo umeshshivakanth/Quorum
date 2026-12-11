@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-40"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-40"
 id: 4
 type: story
 title: "OI, PCR, max pain, walls and divergence"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

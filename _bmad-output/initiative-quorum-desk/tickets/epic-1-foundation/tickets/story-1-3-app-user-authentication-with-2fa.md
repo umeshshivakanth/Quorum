@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-26"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-26"
 id: 3
 type: story
 title: "App user authentication with 2FA"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-58"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-58"
 id: 1
 type: story
 title: "PA primitives library (levels, indicators, patterns)"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

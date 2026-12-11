@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-52"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-52"
 id: 2
 type: story
 title: "VWAP bands, pivots, levels, walls, max pain"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

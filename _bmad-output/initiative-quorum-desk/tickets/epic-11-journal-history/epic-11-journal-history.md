@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-15"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-15"
 type: epic
 title: "Journal, history and analytics"
 parent: "initiative-quorum-desk"

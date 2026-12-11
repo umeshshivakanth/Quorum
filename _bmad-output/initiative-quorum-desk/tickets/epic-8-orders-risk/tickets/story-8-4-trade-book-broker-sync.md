@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-74"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-74"
 id: 4
 type: story
 title: "Trade book + broker sync"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

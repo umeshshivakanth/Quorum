@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-59"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-59"
 id: 2
 type: story
 title: "Brooks / Coulling / Natenberg / Connors voters"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-7"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-7"
 type: epic
 title: "Composite engine and options analytics"
 parent: "initiative-quorum-desk"

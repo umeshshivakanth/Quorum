@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-43"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-43"
 id: 7
 type: story
 title: "Regime classifier with hysteresis and recommendation text"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

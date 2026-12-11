@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-19"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-19"
 type: epic
 title: "SIP-Worthy"
 parent: "initiative-quorum-desk"

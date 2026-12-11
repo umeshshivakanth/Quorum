@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-47"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-47"
 id: 4
 type: story
 title: "Options analytics widgets (OI, OI change, gamma heatmap)"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

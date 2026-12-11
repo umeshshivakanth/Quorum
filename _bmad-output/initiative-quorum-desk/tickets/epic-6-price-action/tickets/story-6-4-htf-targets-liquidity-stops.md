@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-61"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-61"
 id: 4
 type: story
 title: "HTF targets + liquidity stops"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

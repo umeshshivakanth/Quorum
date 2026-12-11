@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-54"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-54"
 id: 4
 type: story
 title: "Volume / CVD sub-chart"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

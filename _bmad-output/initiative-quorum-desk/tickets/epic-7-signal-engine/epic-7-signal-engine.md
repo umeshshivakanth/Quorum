@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-11"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-11"
 type: epic
 title: "Signal engine with central gate"
 parent: "initiative-quorum-desk"

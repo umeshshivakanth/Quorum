@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-80"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-80"
 id: 2
 type: story
 title: "Alert rules (min confidence, cooldown, entry-only)"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

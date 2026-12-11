@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-64"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-64"
 id: 2
 type: story
 title: "Central emission gate (MTF, reversal block, cooldown, time rules, warm-up, dedup) with suppression log"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

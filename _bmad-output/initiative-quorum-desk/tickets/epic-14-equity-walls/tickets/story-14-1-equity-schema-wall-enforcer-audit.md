@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-99"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-99"
 id: 1
 type: story
 title: "Equity schema + wall enforcer + audit"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

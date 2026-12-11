@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-75"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-75"
 id: 5
 type: story
 title: "Auto exits (SL, target, trail, MIS 15:15, close-all)"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

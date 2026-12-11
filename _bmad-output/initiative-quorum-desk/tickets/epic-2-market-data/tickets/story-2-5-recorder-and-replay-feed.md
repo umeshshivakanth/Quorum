@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-34"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-34"
 id: 5
 type: story
 title: "Recorder and replay feed"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

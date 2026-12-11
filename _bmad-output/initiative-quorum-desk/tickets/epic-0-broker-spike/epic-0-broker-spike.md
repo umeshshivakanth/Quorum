@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-4"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-4"
 type: epic
 title: "Spike: de-risk the broker integration"
 parent: "initiative-quorum-desk"

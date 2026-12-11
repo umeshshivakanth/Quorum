@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-82"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-82"
 id: 1
 type: story
 title: "Global cues + FII/DII sources (with fallbacks)"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

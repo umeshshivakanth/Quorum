@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-5"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-5"
 type: epic
 title: "Foundation, app auth and broker connectivity"
 parent: "initiative-quorum-desk"
@@ -11,7 +11,7 @@ sources: ["docs/prd/epic-list.md", "docs/prd/epic-1-foundation.md"]
 companions: []
 after: ["epic-0-broker-spike"]
 refined: false
-risk: low
+risk: medium
 ---
 
 # Foundation, app auth and broker connectivity

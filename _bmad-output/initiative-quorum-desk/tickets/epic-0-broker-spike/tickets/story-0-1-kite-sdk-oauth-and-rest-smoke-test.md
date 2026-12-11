@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-22"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-22"
 id: 1
 type: story
 title: "Kite SDK, OAuth and REST smoke test on .NET 10"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: true
 risk: high
 ---

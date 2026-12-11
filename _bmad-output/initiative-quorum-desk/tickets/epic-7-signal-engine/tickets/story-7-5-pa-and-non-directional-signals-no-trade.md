@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-67"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-67"
 id: 5
 type: story
 title: "PA and non-directional signals + NO_TRADE"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

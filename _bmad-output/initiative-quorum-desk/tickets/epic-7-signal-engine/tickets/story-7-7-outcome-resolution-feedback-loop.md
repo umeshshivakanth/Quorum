@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-69"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-69"
 id: 7
 type: story
 title: "Outcome resolution + feedback loop"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: ["9.1"]
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

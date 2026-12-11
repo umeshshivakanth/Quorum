@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-49"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-49"
 id: 6
 type: story
 title: "Layout customisation"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

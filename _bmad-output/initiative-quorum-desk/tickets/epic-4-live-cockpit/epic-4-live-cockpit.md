@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-8"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-8"
 type: epic
 title: "Live cockpit UI"
 parent: "initiative-quorum-desk"

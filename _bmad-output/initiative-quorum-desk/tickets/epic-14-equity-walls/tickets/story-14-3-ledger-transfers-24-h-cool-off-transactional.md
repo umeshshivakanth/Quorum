@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-101"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-101"
 id: 3
 type: story
 title: "Ledger transfers (24-h cool-off, transactional)"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

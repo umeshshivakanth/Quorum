@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-38"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-38"
 id: 2
 type: story
 title: "Composite, EMA smoothing and labels"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

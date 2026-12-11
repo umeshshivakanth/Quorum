@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-16"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-16"
 type: epic
 title: "Backtest lab (parity-first)"
 parent: "initiative-quorum-desk"

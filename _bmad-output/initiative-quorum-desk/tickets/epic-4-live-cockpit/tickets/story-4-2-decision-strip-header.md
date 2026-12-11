@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-45"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-45"
 id: 2
 type: story
 title: "Decision strip + header"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

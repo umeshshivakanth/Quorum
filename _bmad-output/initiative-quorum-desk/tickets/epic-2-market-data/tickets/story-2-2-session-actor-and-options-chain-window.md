@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-31"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-31"
 id: 2
 type: story
 title: "Session actor and options-chain window"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-109"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-109"
 id: 7
 type: story
 title: "§6 sector scan + ranking + baselines + transitions"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

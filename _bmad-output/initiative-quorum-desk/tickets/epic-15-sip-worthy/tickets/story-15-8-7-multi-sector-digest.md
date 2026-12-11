@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-110"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-110"
 id: 8
 type: story
 title: "§7 multi-sector + digest"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

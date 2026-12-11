@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-66"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-66"
 id: 4
 type: story
 title: "Rules signals + direction state machine"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

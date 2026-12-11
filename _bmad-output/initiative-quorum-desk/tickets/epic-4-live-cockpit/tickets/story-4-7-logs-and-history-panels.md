@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-50"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-50"
 id: 7
 type: story
 title: "Logs and history panels"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

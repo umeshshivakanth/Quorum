@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-57"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-57"
 id: 7
 type: story
 title: "Markers (trades, signals)"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

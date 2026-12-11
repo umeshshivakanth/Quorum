@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-30"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-30"
 id: 1
 type: story
 title: "Market feed: tick ingest and reconnect"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

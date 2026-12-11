@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-100"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-100"
 id: 2
 type: story
 title: "ASM fetch job + banner"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

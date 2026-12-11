@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-60"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-60"
 id: 3
 type: story
 title: "Swing / structure / MTF cascade (enforced)"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

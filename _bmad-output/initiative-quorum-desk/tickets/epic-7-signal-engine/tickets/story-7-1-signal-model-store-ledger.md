@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-63"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-63"
 id: 1
 type: story
 title: "Signal model + store + ledger"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

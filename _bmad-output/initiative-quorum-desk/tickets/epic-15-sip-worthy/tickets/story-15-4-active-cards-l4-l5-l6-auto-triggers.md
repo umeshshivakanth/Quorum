@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-106"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-106"
 id: 4
 type: story
 title: "Active cards + L4/L5/L6 auto triggers"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-9"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-9"
 type: epic
 title: "Chart workspace"
 parent: "initiative-quorum-desk"

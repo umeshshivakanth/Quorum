@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-29"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-29"
 id: 6
 type: story
 title: "Settings store and health page v1"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

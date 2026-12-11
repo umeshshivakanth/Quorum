@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-56"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-56"
 id: 6
 type: story
 title: "Price alerts + prefs"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-97"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-97"
 id: 2
 type: story
 title: "Bulk HistoricalFixtures import (validated, deduped; extends the curated importer from 2.7)"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

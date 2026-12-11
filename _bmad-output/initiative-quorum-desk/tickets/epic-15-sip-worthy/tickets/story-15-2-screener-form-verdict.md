@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-104"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-104"
 id: 2
 type: story
 title: "Screener form + verdict"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-116"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-116"
 id: 3
 type: story
 title: "Entry form + rule strip + write-time walls"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

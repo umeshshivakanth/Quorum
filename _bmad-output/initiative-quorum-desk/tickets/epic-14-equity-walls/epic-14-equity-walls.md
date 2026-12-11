@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-18"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-18"
 type: epic
 title: "Equity platform and walls"
 parent: "initiative-quorum-desk"

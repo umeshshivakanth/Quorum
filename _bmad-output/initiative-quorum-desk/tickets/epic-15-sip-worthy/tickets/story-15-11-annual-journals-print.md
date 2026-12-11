@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-113"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-113"
 id: 11
 type: story
 title: "Annual journals (print)"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

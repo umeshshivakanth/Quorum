@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-39"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-39"
 id: 3
 type: story
 title: "Signal confidence calculator"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

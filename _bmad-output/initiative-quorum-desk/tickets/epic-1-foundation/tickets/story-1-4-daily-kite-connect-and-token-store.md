@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-27"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-27"
 id: 4
 type: story
 title: "Daily Kite connect and token store"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-36"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-36"
 id: 7
 type: story
 title: "Recorded-day importer from the legacy corpus"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-28"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-28"
 id: 5
 type: story
 title: "Instrument catalogue sync"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

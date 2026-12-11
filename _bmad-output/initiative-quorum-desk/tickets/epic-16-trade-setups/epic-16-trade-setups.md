@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-20"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-20"
 type: epic
 title: "Trade Setups"
 parent: "initiative-quorum-desk"

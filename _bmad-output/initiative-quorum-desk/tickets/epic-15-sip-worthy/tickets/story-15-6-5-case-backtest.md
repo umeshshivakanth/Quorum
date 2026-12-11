@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-108"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-108"
 id: 6
 type: story
 title: "§5 case backtest"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

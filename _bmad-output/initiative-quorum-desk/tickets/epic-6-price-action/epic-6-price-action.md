@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-10"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-10"
 type: epic
 title: "Price action and structure"
 parent: "initiative-quorum-desk"

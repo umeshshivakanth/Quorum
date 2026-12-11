@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-84"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-84"
 id: 3
 type: story
 title: "Morning brief (LLM) + playbook UI"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-65"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-65"
 id: 3
 type: story
 title: "Validation gate PASS/FAIL/ABSTAIN (shared lib)"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

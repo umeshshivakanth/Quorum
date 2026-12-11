@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-102"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-102"
 id: 4
 type: story
 title: "Mode-switch speed bump"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

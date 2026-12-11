@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-86"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-86"
 id: 5
 type: story
 title: "AI advisor (manual + rate-limited auto) + prompt versioning + logs + accuracy"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

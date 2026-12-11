@@ -54,4 +54,5 @@ Epic > Story only. No Feature level. The initiative (`initiative-quorum-desk`) s
 
 - Ticket tree: `_bmad-output/initiative-quorum-desk/` (`tickets/tickets.toml` lists epics; each `epic-*/tickets/` holds its `tickets.toml` and `story-*.md` files).
 - Jira mirror config: `_bmad/custom/ticketing-store-config.toml` (project KAN).
+- Jira board index (every epic and story with its KAN key): `_bmad-output/initiative-quorum-desk/jira-board.md`. Each ticket file also carries `tracker_id`, `remote` and `tracker_status`.
 - To install the BMAD v7 skills locally: `npx bmad-method install` in the repo root, then talk to Sofia (`bmad-agent-po`), e.g. "What's ready?" or "Refine story 0.1".

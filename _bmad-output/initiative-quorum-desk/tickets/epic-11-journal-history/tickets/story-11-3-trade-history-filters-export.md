@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-89"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-89"
 id: 3
 type: story
 title: "Trade history + filters + export"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

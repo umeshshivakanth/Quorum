@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-71"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-71"
 id: 1
 type: story
 title: "Broker mock + order service (market, DAY, NFO) with fill reconciliation"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

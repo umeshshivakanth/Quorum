@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-32"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-32"
 id: 3
 type: story
 title: "Candle builder and multi-timeframe aggregation"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

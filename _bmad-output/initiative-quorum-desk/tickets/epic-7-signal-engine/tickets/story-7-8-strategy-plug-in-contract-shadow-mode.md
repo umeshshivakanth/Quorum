@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-70"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-70"
 id: 8
 type: story
 title: "Strategy plug-in contract + shadow mode"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

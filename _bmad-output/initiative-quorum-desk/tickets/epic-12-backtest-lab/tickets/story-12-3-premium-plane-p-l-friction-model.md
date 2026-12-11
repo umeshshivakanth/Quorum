@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-93"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-93"
 id: 3
 type: story
 title: "Premium-plane P&L + friction model"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

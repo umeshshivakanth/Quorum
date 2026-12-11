@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-111"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-111"
 id: 9
 type: story
 title: "§8 schedules"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

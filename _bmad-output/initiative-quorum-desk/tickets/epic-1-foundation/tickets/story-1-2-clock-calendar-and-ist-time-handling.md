@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-25"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-25"
 id: 2
 type: story
 title: "Clock, calendar and IST time handling"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

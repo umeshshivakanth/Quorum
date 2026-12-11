@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-37"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-37"
 id: 1
 type: story
 title: "Eight factor calculators with explicit weights"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

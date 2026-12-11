@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-62"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-62"
 id: 5
 type: story
 title: "PA display panels"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

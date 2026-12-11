@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-17"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-17"
 type: epic
 title: "Data migration"
 parent: "initiative-quorum-desk"

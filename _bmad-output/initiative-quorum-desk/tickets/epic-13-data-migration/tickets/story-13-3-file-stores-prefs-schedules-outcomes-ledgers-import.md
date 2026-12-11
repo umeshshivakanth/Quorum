@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-98"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-98"
 id: 3
 type: story
 title: "File stores (prefs, schedules, outcomes, ledgers) import"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

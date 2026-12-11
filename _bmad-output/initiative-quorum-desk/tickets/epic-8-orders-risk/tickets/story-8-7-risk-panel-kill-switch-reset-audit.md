@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-77"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-77"
 id: 7
 type: story
 title: "Risk panel + kill-switch reset audit"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

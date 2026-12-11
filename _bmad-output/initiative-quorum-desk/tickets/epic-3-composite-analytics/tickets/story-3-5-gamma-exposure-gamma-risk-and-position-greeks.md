@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-41"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-41"
 id: 5
 type: story
 title: "Gamma exposure, gamma risk and position Greeks"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

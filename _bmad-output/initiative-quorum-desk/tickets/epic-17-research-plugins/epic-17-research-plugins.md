@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-21"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-21"
 type: epic
 title: "Research strategies via plug-ins"
 parent: "initiative-quorum-desk"

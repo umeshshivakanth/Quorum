@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-83"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-83"
 id: 2
 type: story
 title: "Pre-market scorer + risk overrides + conflicts"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

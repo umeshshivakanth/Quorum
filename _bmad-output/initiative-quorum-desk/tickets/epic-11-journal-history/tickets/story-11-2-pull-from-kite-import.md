@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-88"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-88"
 id: 2
 type: story
 title: "Pull-from-Kite import"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

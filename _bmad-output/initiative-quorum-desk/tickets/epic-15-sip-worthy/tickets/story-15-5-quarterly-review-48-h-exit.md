@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-107"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-107"
 id: 5
 type: story
 title: "Quarterly review + 48-h exit"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

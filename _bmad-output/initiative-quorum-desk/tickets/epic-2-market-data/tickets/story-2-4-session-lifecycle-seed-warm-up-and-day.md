@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-33"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-33"
 id: 4
 type: story
 title: "Session lifecycle: seed, warm-up and day reset"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-81"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-81"
 id: 3
 type: story
 title: "Scheduled reports (5-min snapshot, EOD summary)"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

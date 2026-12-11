@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-79"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-79"
 id: 1
 type: story
 title: "Notification service (Telegram, web push, in-app) with retries"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

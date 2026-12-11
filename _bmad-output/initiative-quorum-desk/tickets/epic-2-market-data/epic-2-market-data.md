@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-6"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-6"
 type: epic
 title: "Market data engine"
 parent: "initiative-quorum-desk"

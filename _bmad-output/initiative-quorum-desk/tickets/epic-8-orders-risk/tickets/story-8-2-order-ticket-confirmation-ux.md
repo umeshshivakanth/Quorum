@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-72"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-72"
 id: 2
 type: story
 title: "Order ticket + confirmation UX"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: high
 ---

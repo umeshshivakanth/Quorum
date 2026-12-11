@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-96"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-96"
 id: 1
 type: story
 title: "SQL Server → new DB import"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-14"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-14"
 type: epic
 title: "Pre-market and AI advisor"
 parent: "initiative-quorum-desk"

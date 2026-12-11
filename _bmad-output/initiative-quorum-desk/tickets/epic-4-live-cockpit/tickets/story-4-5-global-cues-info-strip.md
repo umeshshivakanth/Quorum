@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-48"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-48"
 id: 5
 type: story
 title: "Global cues + info strip"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

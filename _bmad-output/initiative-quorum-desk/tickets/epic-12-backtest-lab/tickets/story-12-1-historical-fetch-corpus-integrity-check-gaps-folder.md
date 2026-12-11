@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-91"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-91"
 id: 1
 type: story
 title: "Historical fetch + corpus integrity check (gaps, folder typos)"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

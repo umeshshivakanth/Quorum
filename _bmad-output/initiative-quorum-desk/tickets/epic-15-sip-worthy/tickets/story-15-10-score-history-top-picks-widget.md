@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-112"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-112"
 id: 10
 type: story
 title: "Score history + top-picks widget"
@@ -11,6 +11,7 @@ invariants: []
 context: []
 after: []
 refined: false
+tracker_status: backlog
 hitl: false
 risk: medium
 ---

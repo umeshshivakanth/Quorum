@@ -1,6 +1,6 @@
 ---
-tracker_id: ""
-remote: ""
+tracker_id: "KAN-13"
+remote: "https://umeshshivakanthprojects.atlassian.net/browse/KAN-13"
 type: epic
 title: "Alerts and reports"
 parent: "initiative-quorum-desk"
