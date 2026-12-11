@@ -72,3 +72,14 @@ hitl = false
 risk = "medium"
 refine = true
 
+[[entry]]
+id = 7
+type = "story"
+title = "Notification service (Telegram, web push, in-app) with retries"
+description = "Notification service (Telegram, web push, in-app) with retries."
+verify = "To be written when Sofia refines this story."
+covers = []
+after = []
+hitl = false
+risk = "medium"
+refine = true

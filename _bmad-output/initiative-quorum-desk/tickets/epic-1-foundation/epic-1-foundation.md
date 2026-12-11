@@ -36,6 +36,7 @@ The owner can log in, connect Kite and see a health page that shows broker statu
 | **S4** | 1.4 Daily Kite connect and token store |
 | **S5** | 1.5 Instrument catalogue sync |
 | **S6** | 1.6 Settings store and health page v1 |
+| **S7** | 1.7 Notification service (Telegram, web push, in-app) with retries |
 
 ## References
 
@@ -46,3 +47,4 @@ The owner can log in, connect Kite and see a health page that shows broker statu
 ## Notes
 
 - Assumption: requirements stay as PRD FR ids and story acceptance criteria until Sofia refines this epic into EARS requirements (`refined: false`).
+- Decision (2026-12-11): the notification service moved here from Epic 9 (was 9.1) as Story 1.7; Story 1.4's 08:45 reminder and Story 7.7 depend on it.

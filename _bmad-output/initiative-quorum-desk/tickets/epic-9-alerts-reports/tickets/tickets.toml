@@ -1,16 +1,6 @@
 # Stories of PRD epic 9. Table order is build order; ref = "9.<id>".
 
-[[entry]]
-id = 1
-type = "story"
-title = "Notification service (Telegram, web push, in-app) with retries"
-description = "Notification service (Telegram, web push, in-app) with retries."
-verify = "To be written when Sofia refines this story."
-covers = []
-after = []
-hitl = false
-risk = "medium"
-refine = true
+next_id = 4
 
 [[entry]]
 id = 2

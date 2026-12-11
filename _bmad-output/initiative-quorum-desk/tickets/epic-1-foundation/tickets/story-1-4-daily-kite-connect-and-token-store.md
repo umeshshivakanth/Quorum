@@ -27,7 +27,7 @@ As the owner, I want a one-click daily Kite login and a reminder when it's neede
 - **AC1:** `GET /api/v1/broker/login-url` returns the Kite login URL. `GET /api/v1/broker/callback` exchanges the `request_token` for an access token, using the redirect URL proven in Story 0.1.
 - **AC2:** The token is encrypted with Data Protection, stored in Postgres, never logged, and never returned to the browser.
 - **AC3:** `GET /api/v1/broker/status` reports: connected / expired / missing, user id (masked), and token issue time. The App pushes a new token to the Engine via the gRPC `UpdateBrokerSession` command.
-- **AC4:** A Quartz job at 08:45 IST on trading days sends a reminder (in-app now; Telegram once Epic 9 lands) if there is no valid token.
+- **AC4:** A Quartz job at 08:45 IST on trading days sends a reminder (in-app now; Telegram once Story 1.7 lands) if there is no valid token.
 - **AC5:** **No broker password or TOTP secret is stored anywhere** (PRD Q2). A test scans the configuration schema for such keys.
 
 Verify: Every acceptance criterion in the story file passes.

@@ -9,7 +9,7 @@ covers: []
 okrs: []
 invariants: []
 context: []
-after: ["9.1"]
+after: ["1.7"]
 refined: false
 tracker_status: backlog
 hitl: false
@@ -20,7 +20,7 @@ risk: high
 
 ## Description
 
-Outcome resolution + feedback loop. Scope from the PRD epic description: FR-SIG-1..14, 16..20. Depends on Epic 9.1 (notification service) for reversal-watch and signal alerts; build 9.1 before 7.7, or stub it.
+Outcome resolution + feedback loop. Scope from the PRD epic description: FR-SIG-1..14, 16..20. Depends on Story 1.7 (notification service) for reversal-watch and signal alerts; 1.7 is built before 7.7.
 
 ## Requirements
 

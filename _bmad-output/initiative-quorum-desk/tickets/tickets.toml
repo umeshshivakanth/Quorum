@@ -58,9 +58,9 @@ after = [{ epic = 2, needs = "Epic 2 complete: candles and multi-timeframe aggre
 id = 7
 slug = "epic-7-signal-engine"
 title = "Signal engine with central gate"
-description = "FR-SIG-1..14, 16..20. Depends on Story 9.1 (notification service) for reversal-watch and signal alerts; 9.1 is built before 7.7."
+description = "FR-SIG-1..14, 16..20. Depends on Story 1.7 (notification service) for reversal-watch and signal alerts; 1.7 is built before 7.7."
 covers = []
-after = [{ epic = 3, needs = "Epic 3 complete: composite and confidence" }, { epic = 6, needs = "Epic 6 complete: MTF cascade (6.3) and PA primitives (6.1)" }, { epic = 9, needs = "Story 9.1 (notification service) done before Story 7.7" }]
+after = [{ epic = 3, needs = "Epic 3 complete: composite and confidence" }, { epic = 6, needs = "Epic 6 complete: MTF cascade (6.3) and PA primitives (6.1)" }, { epic = 1, needs = "Story 1.7 (notification service) done before Story 7.7" }]
 
 [[epic]]
 id = 8
@@ -74,8 +74,9 @@ after = [{ epic = 1, needs = "Epic 1 complete: Kite connect and instrument catal
 id = 9
 slug = "epic-9-alerts-reports"
 title = "Alerts and reports"
-description = "FR-AL-1..5, EOD daily summary, PA/pivot snapshot."
+description = "FR-AL-1..5, EOD daily summary, PA/pivot snapshot. Alerts and reports are delivered through the notification service, Story 1.7."
 covers = []
+after = [{ epic = 1, needs = "Epic 1 complete: notification service (1.7)" }]
 
 [[epic]]
 id = 10

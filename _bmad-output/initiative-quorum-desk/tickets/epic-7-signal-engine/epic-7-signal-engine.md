@@ -18,7 +18,7 @@ risk: high
 
 ## Description
 
-FR-SIG-1..14, 16..20. Depends on Story 9.1 (notification service) for reversal-watch and signal alerts; 9.1 is built before 7.7.
+FR-SIG-1..14, 16..20. Depends on Story 1.7 (notification service) for reversal-watch and signal alerts; 1.7 is built before 7.7.
 
 Release: **MVP (Quorum Desk v1, phase 1 local)**. PRD epic number: **7**.
 
@@ -43,6 +43,6 @@ Release: **MVP (Quorum Desk v1, phase 1 local)**. PRD epic number: **7**.
 ## Notes
 
 - Assumption: requirements stay as PRD FR ids and story acceptance criteria until Sofia refines this epic into EARS requirements (`refined: false`).
-- Decision (2026-12-11): build Story 9.1 (notification service) before Story 7.7; no stub. Epic 7 keeps its place ahead of Epic 9 in build order because only 7.7 waits on 9.1 (Stories 7.1–7.6 and 7.8 do not), so `tickets.py` will keep reporting this pair under `order_conflict` by design.
+- Decision (2026-12-11): build the notification service before Story 7.7; no stub. The service moved from Epic 9 (was 9.1) to Epic 1 as Story 1.7, so it is done before Epic 7 starts.
 - Decision (2026-12-11): waits on Epic 3 (composite and confidence); declared after tree validation.
 - Decision (2026-12-11): waits on Epic 6 (MTF cascade (6.3) and PA primitives (6.1)); declared after tree validation.

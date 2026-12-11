@@ -14,6 +14,7 @@ Mirror of the ticket tree in Jira project **Quorum (KAN)**. The ticket tree is t
 | 1.4 | [KAN-27](https://umeshshivakanthprojects.atlassian.net/browse/KAN-27) | Daily Kite connect and token store | mvp |
 | 1.5 | [KAN-28](https://umeshshivakanthprojects.atlassian.net/browse/KAN-28) | Instrument catalogue sync | mvp |
 | 1.6 | [KAN-29](https://umeshshivakanthprojects.atlassian.net/browse/KAN-29) | Settings store and health page v1 | mvp |
+| 1.7 | [KAN-79](https://umeshshivakanthprojects.atlassian.net/browse/KAN-79) | Notification service (Telegram, web push, in-app) with retries (moved from 9.1; Jira parent still KAN-13) | mvp |
 | **E2** | [KAN-6](https://umeshshivakanthprojects.atlassian.net/browse/KAN-6) | Market data engine | mvp |
 | 2.1 | [KAN-30](https://umeshshivakanthprojects.atlassian.net/browse/KAN-30) | Market feed: tick ingest and reconnect | mvp |
 | 2.2 | [KAN-31](https://umeshshivakanthprojects.atlassian.net/browse/KAN-31) | Session actor and options-chain window | mvp |
@@ -71,7 +72,6 @@ Mirror of the ticket tree in Jira project **Quorum (KAN)**. The ticket tree is t
 | 8.7 | [KAN-77](https://umeshshivakanthprojects.atlassian.net/browse/KAN-77) | Risk panel + kill-switch reset audit | mvp |
 | 8.8 | [KAN-78](https://umeshshivakanthprojects.atlassian.net/browse/KAN-78) | Live Kite orders from a static IP (phase 2 only) | mvp |
 | **E9** | [KAN-13](https://umeshshivakanthprojects.atlassian.net/browse/KAN-13) | Alerts and reports | mvp |
-| 9.1 | [KAN-79](https://umeshshivakanthprojects.atlassian.net/browse/KAN-79) | Notification service (Telegram, web push, in-app) with retries | mvp |
 | 9.2 | [KAN-80](https://umeshshivakanthprojects.atlassian.net/browse/KAN-80) | Alert rules (min confidence, cooldown, entry-only) | mvp |
 | 9.3 | [KAN-81](https://umeshshivakanthprojects.atlassian.net/browse/KAN-81) | Scheduled reports (5-min snapshot, EOD summary) | mvp |
 | **E10** | [KAN-14](https://umeshshivakanthprojects.atlassian.net/browse/KAN-14) | Pre-market and AI advisor | v1-1 |
